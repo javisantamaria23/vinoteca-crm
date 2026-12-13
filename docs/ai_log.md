@@ -27,4 +27,4 @@ La app vacía desplegada en Vercel, el esquema SQL (probado ejecutándolo dos ve
 - **Pedí una revisión final** de todo el trabajo contra el brief y la guía. Encontró el error del diagrama y varios detalles de la web en móvil.
 
 ## 4. Algo que ahora entiendo y antes no
-*(Escríbelo tú con tus palabras. Una propuesta:)* Que la parte difícil de un CRM no es guardar los datos, sino decidir cuándo dos filas son la misma persona, y que esa decisión hay que poder medirla. Sin la verdad de los datos inventados, un 94 % de acierto y un 70 % me habrían parecido igual de "bien".
+Empecé pensando que un CRM era básicamente una base de datos con los clientes. Montándolo paso a paso, sin saber programar, vi que lo difícil no es guardar los datos, sino decidir cuándo dos filas son la misma persona. Lo que más me sorprendió fue lo del nombre: de 20 parejas que se llamaban igual y vivían en la misma ciudad, solo 6 eran la misma persona. Y la otra sorpresa fue que la vinoteca tiene datos de casi todos sus clientes, pero solo puede escribir legalmente al 28 %. El límite no estaba en los datos, sino en el permiso.

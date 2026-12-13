@@ -73,5 +73,5 @@ Stack: Next.js + TypeScript + Tailwind en Vercel, Postgres en Supabase. Datos: `
 
 - [Modelo de datos](docs/modelo_de_datos.md) ([PDF de una página](docs/pdf/modelo_de_datos.pdf)) · [Fase 0: negocio y preguntas previas](docs/fase0_negocio.md)
 - [Plan de activación](docs/plan_activacion.md) ([PDF](docs/pdf/plan_activacion.pdf))
-- [AI log](docs/ai_log.md): uso de IA declarado, errores detectados y decisiones
+- [AI log](docs/ai_log.md) ([PDF](docs/pdf/ai_log.pdf)): uso de IA declarado, errores detectados y decisiones
 - Detalle técnico: [normalización](docs/normalizacion.md) · [identidad](docs/identidad.md) · [calidad](docs/calidad.md) · [defectos inyectados en los datos](data/defectos_inyectados.md)
