@@ -207,6 +207,10 @@ begin
   end loop;
 end $$;
 
+-- Permiso explícito de lectura para la API (por si el proyecto no lo da por defecto)
+grant usage on schema public to anon, authenticated;
+grant select on all tables in schema public to anon, authenticated;
+
 -- ---------------------------------------------------------------------
 -- 9. Catálogo inicial (vinos inventados)
 -- ---------------------------------------------------------------------
