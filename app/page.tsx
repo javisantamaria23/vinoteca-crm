@@ -3,6 +3,7 @@ import Link from "next/link";
 const SECTIONS = [
   ["/contactos", "Clientes", "Una ficha por persona real, con sus compras online, en tienda y sus catas en una sola cronología."],
   ["/segmentos", "Segmentos", "Audiencias definidas como reglas, con recuento en vivo, exportación y el journey de segunda compra."],
+  ["/calidad", "Calidad de datos", "Seis cifras sobre el estado real de la base: alcanzables, con permiso, duplicados, dormidos…"],
   ["/identidad", "Regla de identidad", "Cómo decide el CRM que dos filas son la misma persona, y cuántas filas resolvió cada pasada."],
   ["/normalizacion", "Normalización", "Qué datos llegaron vacíos o no se pudieron interpretar en cada fuente."],
   ["/catalogo", "Catálogo", "Los vinos que vende la tienda, con su estilo y rango de precio."],
