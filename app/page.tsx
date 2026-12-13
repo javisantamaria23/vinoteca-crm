@@ -18,6 +18,12 @@ export default function Home() {
           </Link>{" "}
           (prueba de conexión con la base de datos)
         </li>
+        <li>
+          <Link href="/normalizacion" className="text-blue-700 hover:underline">
+            Normalización de las fuentes
+          </Link>{" "}
+          (valores vacíos y descartados por campo)
+        </li>
       </ul>
     </main>
   );

@@ -19,3 +19,5 @@ Herramienta usada: Claude (Anthropic), para diseñar, escribir código y revisar
 ## Decisiones tomadas por mí
 - Seguridad (RLS): activada en todas las tablas, con una política de solo lectura para el visitante anónimo. No se desactivó, aunque los datos sean inventados, porque la web es pública y nadie debe poder escribir desde fuera.
 - No quitar puntos ni "+etiquetas" de los Gmail: es preferible un duplicado a fusionar a dos personas distintas.
+- La normalización se hace en SQL, no en TypeScript, para que haya una sola implementación junto a los datos. Las pruebas son SQL (`supabase/tests/normalization_tests.sql`).
+- Los teléfonos escritos en el campo del nombre no se rescatan automáticamente: sería corregir en silencio.
