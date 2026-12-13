@@ -24,6 +24,12 @@ export default function Home() {
           </Link>{" "}
           (valores vacíos y descartados por campo)
         </li>
+        <li>
+          <Link href="/identidad" className="text-blue-700 hover:underline">
+            Regla de identidad
+          </Link>{" "}
+          (las 5 pasadas y sus resultados)
+        </li>
       </ul>
     </main>
   );

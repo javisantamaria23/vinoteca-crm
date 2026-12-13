@@ -21,3 +21,4 @@ Herramienta usada: Claude (Anthropic), para diseñar, escribir código y revisar
 - No quitar puntos ni "+etiquetas" de los Gmail: es preferible un duplicado a fusionar a dos personas distintas.
 - La normalización se hace en SQL, no en TypeScript, para que haya una sola implementación junto a los datos. Las pruebas son SQL (`supabase/tests/normalization_tests.sql`).
 - Los teléfonos escritos en el campo del nombre no se rescatan automáticamente: sería corregir en silencio.
+- **Descripción engañosa de la pasada 3.** La primera versión marcaba todas las coincidencias de la pasada 3 como "mismo teléfono con un email distinto", también cuando el contacto no tenía ningún email (por ejemplo, un pedido como invitado que después aporta su email). Se vio al revisar uno a uno los casos de la pasada 3 contra la verdad. Ahora solo se marca cuando hay un email anterior distinto.
