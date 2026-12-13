@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    { "path": "/api/keepalive?franja=manana", "schedule": "0 7 * * *" },
+    { "path": "/api/keepalive?franja=tarde", "schedule": "0 15 * * *" },
+    { "path": "/api/keepalive?franja=noche", "schedule": "0 22 * * *" }
+  ]
+}
