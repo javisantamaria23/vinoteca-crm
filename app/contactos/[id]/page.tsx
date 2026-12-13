@@ -41,6 +41,13 @@ type Link_ = {
   flag_reason: string | null;
 };
 
+// Campos de identificación de cada fuente, tal como se llaman allí
+const RAW_FIELDS: Record<string, [string, string][]> = {
+  web_orders: [["customer_name", "nombre"], ["customer_email", "email"], ["phone", "teléfono"]],
+  pos_tickets: [["loyalty_card", "tarjeta"], ["phone", "teléfono"]],
+  tasting_signups: [["full_name", "nombre"], ["email", "email"], ["mobile", "móvil"]],
+};
+
 const TYPE_LABEL: Record<string, string> = {
   compra_online: "Compra online",
   compra_tienda: "Compra en tienda",
@@ -265,7 +272,7 @@ async function ContactDetail({ params }: { params: Params }) {
             <thead>
               <tr className="border-b border-zinc-300 text-left">
                 <th className="py-2 pr-3">Fuente</th><th className="py-2 pr-3">Documento</th>
-                <th className="py-2 pr-3">Lo que llegó (nombre · email · teléfono · tarjeta)</th>
+                <th className="py-2 pr-3">Lo que llegó (∅ = vacío)</th>
                 <th className="py-2 pr-3">Regla</th><th className="py-2">Aviso</th>
               </tr>
             </thead>
@@ -274,9 +281,9 @@ async function ContactDetail({ params }: { params: Params }) {
                 const r = raw.get(`${l.source_name}:${l.source_row_id}`) ?? {};
                 const doc = r.order_id ?? r.ticket_id ?? r.signup_id;
                 const line = r.line_no ? ` · línea ${r.line_no}` : "";
-                const fields = [r.customer_name ?? r.full_name, r.customer_email ?? r.email, r.phone ?? r.mobile, r.loyalty_card]
-                  .filter((x) => x !== undefined)
-                  .map((x) => (x === null || x === "" ? "∅" : `“${x}”`))
+                const cols = RAW_FIELDS[l.source_name] ?? [];
+                const fields = cols
+                  .map(([col, label]) => `${label}: ${r[col] === null || r[col] === undefined || r[col] === "" ? "∅" : `“${r[col]}”`}`)
                   .join(" · ");
                 return (
                   <tr key={l.link_id} className="border-b border-zinc-100 align-top">
