@@ -159,7 +159,7 @@ begin
     flag := false; reason := null; c := null;
 
     -- Tickets sin tarjeta ni teléfono: venta anónima, no es nadie.
-    if r.email_norm is null and r.phone_norm is null and r.card_norm is null then
+    if r.source_name = 'pos_tickets' and r.phone_norm is null and r.card_norm is null then
       insert into resolution_run_stats values ('anonimo', 0, 1, cardinality(r.raw_ids), '', now())
       on conflict (step) do update set documents = resolution_run_stats.documents + 1,
                                        source_rows = resolution_run_stats.source_rows + excluded.source_rows;
