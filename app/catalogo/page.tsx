@@ -56,7 +56,7 @@ async function ProductTable() {
       <p className="mb-4 text-sm text-zinc-600">
         {products.length} vinos leídos en directo de la tabla <code>product</code>.
       </p>
-      <table className="w-full border-collapse text-sm">
+      <div className="overflow-x-auto"><table className="w-full border-collapse text-sm">
         <thead>
           <tr className="border-b border-zinc-300 text-left">
             <th className="py-2 pr-4">SKU</th>
@@ -79,7 +79,7 @@ async function ProductTable() {
             </tr>
           ))}
         </tbody>
-      </table>
+      </table></div>
     </>
   );
 }

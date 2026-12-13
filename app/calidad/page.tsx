@@ -68,7 +68,7 @@ async function Panel() {
       </div>
 
       <h2 className="mb-2 mt-10 text-lg font-medium">Indicadores de apoyo</h2>
-      <table className="w-full max-w-2xl border-collapse text-sm">
+      <div className="overflow-x-auto"><table className="w-full max-w-2xl border-collapse text-sm">
         <tbody>
           <Row k="Pares pendientes en la cola de revisión (mismo nombre y ciudad, no fusionados)" v={e.review_pending} />
           <Row k="Uniones marcadas para revisar (email compartido, teléfono con otro email…)" v={e.flagged_links} />
@@ -78,7 +78,7 @@ async function Panel() {
           <Row k="Clientes que compran online y en tienda (identificados en ambos canales)" v={e.omnichannel} />
           <Row k="Clientes sin nombre (solo conocidos por la tarjeta o el teléfono en tienda)" v={e.no_name} />
         </tbody>
-      </table>
+      </table></div>
       <p className="mt-4 text-sm text-zinc-600">
         Más detalle en <Link href="/identidad" className="underline">Regla de identidad</Link> y{" "}
         <Link href="/normalizacion" className="underline">Normalización</Link>.

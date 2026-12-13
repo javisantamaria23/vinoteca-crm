@@ -227,7 +227,7 @@ async function ContactDetail({ params }: { params: Params }) {
 
       <section className="mb-10">
         <h2 className="mb-2 text-lg font-medium">Cronología ({events.length} hechos, de todas las fuentes)</h2>
-        <table className="w-full border-collapse text-sm">
+        <div className="overflow-x-auto"><table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b border-zinc-300 text-left">
               <th className="py-2 pr-3">Fecha</th><th className="py-2 pr-3">Qué</th>
@@ -259,7 +259,7 @@ async function ContactDetail({ params }: { params: Params }) {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { getSupabase } from "@/lib/supabase";
@@ -30,7 +31,7 @@ export default function IdentidadPage() {
         pasada que encaja. Un pedido, ticket o inscripción se decide una sola vez para todas sus líneas.
       </p>
 
-      <table className="mb-8 w-full border-collapse text-sm">
+      <div className="overflow-x-auto mb-8"><table className="w-full border-collapse text-sm">
         <thead>
           <tr className="border-b border-zinc-300 text-left">
             <th className="py-2 pr-3">Pasada</th><th className="py-2 pr-3">Regla</th>
@@ -45,7 +46,7 @@ export default function IdentidadPage() {
             </tr>
           ))}
         </tbody>
-      </table>
+      </table></div>
 
       <ul className="mb-8 list-disc space-y-1 pl-6 text-sm text-zinc-700">
         <li>Si una fila trae el email de un contacto y el teléfono de otro, los dos se fusionan: sobrevive el más antiguo y el otro queda apuntando a él (<code>merged_into</code>). No se borra nada.</li>
@@ -87,7 +88,7 @@ async function Results() {
       <p className="mb-3 text-sm text-zinc-600">
         De {totalRows} filas de origen, esto es lo que decidió cada pasada.
       </p>
-      <table className="mb-8 w-full border-collapse text-sm">
+      <div className="overflow-x-auto mb-8"><table className="w-full border-collapse text-sm">
         <thead>
           <tr className="border-b border-zinc-300 text-left">
             <th className="py-2 pr-3">Qué pasó</th>
@@ -106,7 +107,7 @@ async function Results() {
             </tr>
           ))}
         </tbody>
-      </table>
+      </table></div>
 
       <div className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
         <Tile label="Contactos únicos en el CRM" value={ev.contactos_crm} />
@@ -114,12 +115,16 @@ async function Results() {
         <Tile label="Pares en la cola de revisión" value={review.count ?? 0} />
       </div>
 
+      <Suspense fallback={<p className="text-sm text-zinc-500">Cargando la cola de revisión…</p>}>
+        <ReviewQueue />
+      </Suspense>
+
       <h2 className="mb-2 text-lg font-medium">Comprobación contra la verdad</h2>
       <p className="mb-3 text-sm text-zinc-600">
         Como los datos son inventados, sabemos qué persona real hay detrás de cada fila. El CRM no usa esa
         información para decidir; solo sirve para medir si ha acertado.
       </p>
-      <table className="w-full border-collapse text-sm">
+      <div className="overflow-x-auto"><table className="w-full border-collapse text-sm">
         <tbody>
           <EvalRow label="Personas reales identificables en los datos" value={ev.personas_reales_identificables} />
           <EvalRow label="Resueltas perfectamente (todas sus filas en un único contacto, sin mezclas)"
@@ -127,7 +132,7 @@ async function Results() {
           <EvalRow label="Repartidas en más de un contacto (duplicados que el CRM no pudo unir)" value={ev.personas_repartidas_en_varios_contactos} />
           <EvalRow label="Contactos que mezclan a dos personas reales (fusiones erróneas)" value={ev.contactos_que_mezclan_personas} />
         </tbody>
-      </table>
+      </table></div>
     </>
   );
 }
@@ -147,5 +152,72 @@ function EvalRow({ label, value }: { label: string; value: number | string }) {
       <td className="py-2 pr-3">{label}</td>
       <td className="py-2 text-right font-semibold">{value}</td>
     </tr>
+  );
+}
+
+type Review = { review_id: number; source_name: string; new_contact_id: number; candidate_contact_id: number; reason: string; status: string };
+
+// La cola de la pasada 4: pares que comparten nombre y ciudad pero nada más. No se fusionan.
+async function ReviewQueue() {
+  await connection();
+  const supabase = getSupabase();
+  if (!supabase) return null;
+  const { data, error } = await supabase.from("identity_review_queue").select("*").order("review_id");
+  if (error) return <p className="text-red-700">Error: {error.message}</p>;
+  const reviews = (data ?? []) as Review[];
+  const ids = [...new Set(reviews.flatMap((r) => [r.new_contact_id, r.candidate_contact_id]))];
+  if (!ids.length) return null;
+
+  const [people, links] = await Promise.all([
+    supabase.from("v_contact_metrics").select("contact_id, full_name, city").in("contact_id", ids),
+    supabase.from("contact_source_link").select("contact_id, source_name, source_row_id").in("contact_id", ids),
+  ]);
+  const linkRows = (links.data ?? []) as { contact_id: number; source_name: string; source_row_id: number }[];
+  const { data: truth } = await supabase
+    .from("eval_ground_truth")
+    .select("source_name, raw_id, true_person_id")
+    .in("raw_id", [...new Set(linkRows.map((l) => l.source_row_id))]);
+
+  const truthByRow = new Map((truth ?? []).map((t) => [`${t.source_name}:${t.raw_id}`, t.true_person_id as number | null]));
+  const realPeople = (cid: number) =>
+    new Set(linkRows.filter((l) => l.contact_id === cid).map((l) => truthByRow.get(`${l.source_name}:${l.source_row_id}`)).filter((x) => x != null));
+  const name = new Map((people.data ?? []).map((p) => [p.contact_id, `${p.full_name || "sin nombre"}${p.city ? ` (${p.city})` : ""}`]));
+
+  const verdicts = reviews.map((r) => {
+    const a = realPeople(r.new_contact_id);
+    const b = realPeople(r.candidate_contact_id);
+    return [...a].some((x) => b.has(x));
+  });
+  const same = verdicts.filter(Boolean).length;
+
+  return (
+    <section className="mb-8">
+      <h2 className="mb-1 text-lg font-medium">Cola de revisión (pasada 4): {reviews.length} pares sin fusionar</h2>
+      <p className="mb-3 text-sm text-zinc-600">
+        Comparten nombre y ciudad, pero ni email, ni teléfono, ni tarjeta. Una persona debería decidir. Comprobado
+        contra la verdad: <strong>solo {same} de {reviews.length} son la misma persona</strong>. Si el CRM los hubiera
+        fusionado automáticamente, se habría equivocado {reviews.length - same} veces.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
+          <thead>
+            <tr className="border-b border-zinc-300 text-left">
+              <th className="py-2 pr-3">Contacto</th><th className="py-2 pr-3">¿Es el mismo que…?</th>
+              <th className="py-2 pr-3">Estado</th><th className="py-2">Según la verdad</th>
+            </tr>
+          </thead>
+          <tbody>
+            {reviews.map((r, i) => (
+              <tr key={r.review_id} className="border-b border-zinc-100">
+                <td className="py-2 pr-3"><Link className="text-blue-800 hover:underline" href={`/contactos/${r.new_contact_id}`}>#{r.new_contact_id}</Link> {name.get(r.new_contact_id)}</td>
+                <td className="py-2 pr-3"><Link className="text-blue-800 hover:underline" href={`/contactos/${r.candidate_contact_id}`}>#{r.candidate_contact_id}</Link> {name.get(r.candidate_contact_id)}</td>
+                <td className="py-2 pr-3">{r.status}</td>
+                <td className={`py-2 ${verdicts[i] ? "text-green-800" : "text-red-800"}`}>{verdicts[i] ? "misma persona" : "personas distintas"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
   );
 }

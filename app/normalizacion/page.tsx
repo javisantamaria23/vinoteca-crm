@@ -57,7 +57,7 @@ async function Report() {
               {SOURCE_LABEL[s] ?? s}{" "}
               <span className="text-sm font-normal text-zinc-500">({sr[0]?.total_rows} filas)</span>
             </h2>
-            <table className="w-full border-collapse text-sm">
+            <div className="overflow-x-auto"><table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="border-b border-zinc-300 text-left">
                   <th className="py-2 pr-4">Campo</th>
@@ -85,7 +85,7 @@ async function Report() {
                   );
                 })}
               </tbody>
-            </table>
+            </table></div>
           </section>
         );
       })}
