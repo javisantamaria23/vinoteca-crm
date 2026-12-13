@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { getSupabase } from "@/lib/supabase";
@@ -88,10 +87,7 @@ async function ProductTable() {
 function Shell({ children }: { children: React.ReactNode }) {
   return (
     <main className="mx-auto max-w-4xl p-8">
-      <Link href="/" className="text-sm text-zinc-500 hover:underline">
-        ← Inicio
-      </Link>
-      <h1 className="mb-4 mt-2 text-2xl font-semibold">Catálogo de vinos</h1>
+      <h1 className="mb-4 text-2xl font-semibold">Catálogo de vinos</h1>
       {children}
     </main>
   );

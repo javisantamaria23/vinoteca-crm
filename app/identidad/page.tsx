@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { getSupabase } from "@/lib/supabase";
@@ -23,8 +22,7 @@ const PASSES = [
 export default function IdentidadPage() {
   return (
     <main className="mx-auto max-w-4xl p-8">
-      <Link href="/" className="text-sm text-zinc-500 hover:underline">← Inicio</Link>
-      <h1 className="mb-2 mt-2 text-2xl font-semibold">Regla de identidad</h1>
+      <h1 className="mb-2 text-2xl font-semibold">Regla de identidad</h1>
       <p className="mb-4 text-sm text-zinc-600">
         Cómo decide el CRM que dos filas de fuentes distintas son la misma persona. Cada persona recibe un
         identificador propio (<code>contact_id</code>) que no depende de ninguna fuente. Las filas se procesan

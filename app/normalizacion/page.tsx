@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { getSupabase } from "@/lib/supabase";
@@ -20,10 +19,7 @@ const SOURCE_LABEL: Record<string, string> = {
 export default function NormalizacionPage() {
   return (
     <main className="mx-auto max-w-4xl p-8">
-      <Link href="/" className="text-sm text-zinc-500 hover:underline">
-        ← Inicio
-      </Link>
-      <h1 className="mb-2 mt-2 text-2xl font-semibold">Normalización de las fuentes</h1>
+      <h1 className="mb-2 text-2xl font-semibold">Normalización de las fuentes</h1>
       <p className="mb-6 text-sm text-zinc-600">
         Por cada campo: cuántas filas llegaron vacías y cuántas llegaron rellenas pero no se pudieron
         interpretar, por lo que se descartan en lugar de adivinar. Las fuentes originales no se
