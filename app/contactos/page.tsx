@@ -65,7 +65,8 @@ async function ContactList({ searchParams }: { searchParams: SP }) {
     // quitamos caracteres que romperían el filtro; los teléfonos se buscan solo por cifras
     const safe = q.replace(/[,()%*\\]/g, " ").trim();
     const digits = q.replace(/\D/g, "");
-    const parts = [`full_name.ilike.%${safe}%`, `email_norm.ilike.%${safe.toLowerCase()}%`, `city.ilike.%${safe}%`];
+    const plain = safe.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const parts = [`name_norm.ilike.%${plain}%`, `full_name.ilike.%${safe}%`, `email_norm.ilike.%${safe.toLowerCase()}%`, `city.ilike.%${safe}%`];
     if (digits.length >= 3) parts.push(`phone_norm.ilike.%${digits}%`);
     if (/^\d+$/.test(q) && q.length < 7) parts.push(`contact_id.eq.${q}`);
     query = query.or(parts.join(","));

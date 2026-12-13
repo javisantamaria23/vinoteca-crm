@@ -104,7 +104,9 @@ select
   (coalesce(k.granted, false) and k.consent_date <= cfg.as_of_date - interval '24 months') as needs_repermission,
   coalesce(s.n_sources, 0)                                                as n_sources,
   coalesce(s.n_source_rows, 0)                                            as n_source_rows,
-  exists (select 1 from contact_source_link l where l.contact_id = c.contact_id and l.flagged) as has_flags
+  exists (select 1 from contact_source_link l where l.contact_id = c.contact_id and l.flagged) as has_flags,
+  c.name_norm,
+  (cfg.as_of_date - a.first_purchase_on)                                  as days_since_first_purchase
 from live c
 cross join cfg
 left join p_agg a        on a.contact_id = c.contact_id

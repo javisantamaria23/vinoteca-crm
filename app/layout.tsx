@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 
 const NAV = [
   ["/contactos", "Clientes"],
+  ["/segmentos", "Segmentos"],
   ["/identidad", "Regla de identidad"],
   ["/normalizacion", "Normalización"],
   ["/catalogo", "Catálogo"],
