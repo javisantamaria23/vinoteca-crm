@@ -15,13 +15,13 @@ erDiagram
     contact ||--o{ interaction : "compras y catas"
     contact ||--o{ consent_event : "permisos"
     contact |o--o{ contact : "merged_into (fusiones)"
-    contact_source_link }o--|| source_web_orders : ""
-    contact_source_link }o--|| source_pos_tickets : ""
-    contact_source_link }o--|| source_tasting_signups : ""
-    interaction }o--o| product : ""
+    source_web_orders ||--o| contact_source_link : "0 o 1 persona"
+    source_pos_tickets ||--o| contact_source_link : "0 o 1 persona"
+    source_tasting_signups ||--o| contact_source_link : "0 o 1 persona"
+    product |o--o{ interaction : "vino comprado"
 ```
 
-El detalle está en [docs/modelo_de_datos.md](docs/modelo_de_datos.md).
+El detalle está en [docs/modelo_de_datos.md](docs/modelo_de_datos.md). Las respuestas de la fase 0, escritas antes de programar, están en [docs/fase0_negocio.md](docs/fase0_negocio.md).
 
 ## La regla de identidad, en cinco líneas
 
@@ -52,7 +52,7 @@ Resultado: de **1.489 filas** salen **463 clientes únicos**. 399 filas se resue
 - **Top 10 % por valor** (11 personas): sin descuento, con acceso anticipado a vinos limitados.
 - **Journey de segunda compra** (13 personas): se dispara a los 30 días de la primera compra sin una segunda. Tiene un 10 % de grupo de control y se mide por la tasa de segunda compra frente al control.
 
-Los segmentos se guardan como reglas, se recalculan al abrirlos y se exportan con los campos mínimos. Nadie sin consentimiento puede entrar en ninguna audiencia. Ver [docs/plan_activacion.md](docs/plan_activacion.md).
+Además, para probar el flujo completo, se creó desde el constructor el segmento **Reactivación de inactivos** (35 personas), que se guardó, se reabrió y se exportó con el mismo número de filas. Los segmentos se guardan como reglas, se recalculan al abrirlos y se exportan con los campos mínimos. Nadie sin consentimiento puede entrar en ninguna audiencia. Ver [docs/plan_activacion.md](docs/plan_activacion.md).
 
 ## Qué construiría después
 
@@ -69,4 +69,9 @@ Los segmentos se guardan como reglas, se recalculan al abrirlos y se exportan co
 
 Stack: Next.js + TypeScript + Tailwind en Vercel, Postgres en Supabase. Datos: `python3 scripts/generate_data.py` (semilla fija). En el SQL Editor de Supabase, en este orden: `supabase/schema.sql`, `seed_sources.sql`, `normalization.sql` (y `tests/normalization_tests.sql`), `resolution.sql`, `metrics.sql`, `segments.sql`, `quality.sql`. La web lee con la clave pública de solo lectura; la única escritura permitida es guardar un segmento.
 
-Uso de IA declarado en [docs/ai_log.md](docs/ai_log.md).
+## Documentos de la entrega
+
+- [Modelo de datos](docs/modelo_de_datos.md) ([PDF de una página](docs/pdf/modelo_de_datos.pdf)) · [Fase 0: negocio y preguntas previas](docs/fase0_negocio.md)
+- [Plan de activación](docs/plan_activacion.md) ([PDF](docs/pdf/plan_activacion.pdf))
+- [AI log](docs/ai_log.md): uso de IA declarado, errores detectados y decisiones
+- Detalle técnico: [normalización](docs/normalizacion.md) · [identidad](docs/identidad.md) · [calidad](docs/calidad.md) · [defectos inyectados en los datos](data/defectos_inyectados.md)

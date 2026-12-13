@@ -29,9 +29,13 @@ Las audiencias se definen como reglas en la tabla `segment` y se calculan en viv
 
 Tamaño hoy: 13 personas (otras 36 cumplen la regla sin consentimiento). **Limitación honesta:** con cohortes tan pequeñas, una sola no permite conclusiones. Hay que acumular varios meses antes de comparar los grupos.
 
+## Extra · Reactivación de inactivos (creado con el constructor)
+
+Clientes con permiso cuya última compra fue hace más de 9 meses: **35 personas** (96 más sin permiso). Campaña con **parada definida**: dos envíos en 60 días, y a quien no abra ni compre se le **suprime** de las campañas de reactivación. Se creó desde `/segmentos/nuevo` para probar el flujo completo: definir, guardar, reabrir y exportar (35 filas, igual que en pantalla).
+
 ## Lo que dicen estos números al negocio
 
-En las tres audiencias hay **más personas excluidas por falta de consentimiento que dentro**. El techo de cualquier campaña de la vinoteca no es la base de datos, es el permiso. La acción más rentable es recoger el consentimiento en los puntos donde hoy se pierde: la tienda física (no lo pide) y las catas.
+En todas las audiencias hay **más personas excluidas por falta de consentimiento que dentro**. El techo de cualquier campaña de la vinoteca no es la base de datos, es el permiso. La acción más rentable es recoger el consentimiento en los puntos donde hoy se pierde: la tienda física (no lo pide) y las catas.
 
 ## Exportación
 
