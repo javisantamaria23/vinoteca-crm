@@ -1,0 +1,177 @@
+signup_id,full_name,email,mobile,city,tasting_name,tasting_date,signed_up_on,attended,consent_checkbox
+C1028,Víctor Castillo,,0034619098624,Valencia,Cata de Bobal,2024-02-15,2024-02-01,0,
+C1029,0034614036965,,,Godella,Cata de Bobal,2024-02-15,2024-02-07,1,
+C1039,lucía pastor,lucia.pastor@example.net,629275243,Valencia,Cata de Bobal,2024-02-15,31/01/2024,0,si
+C1051,lorena martí, LORENAMARTI50@EXAMPLE.COM,644 271 739,Valencia,Cata de Bobal,2024-02-15,2024-02-10,1,si
+C1109,Cristina Ramos, cristina.ramos@example.org ,611207545,Valencia,Cata de Bobal,2024-02-15,2024-02-11,1,Sí
+C1156,FERNANDO ALVAREZ, FERNANDO.ALVAREZ@EXAMPLE.COM,690048964,Paterna,Cata de Bobal,2024-02-15,2024-02-09,1,Sí
+C1158,Iván Méndez,ivanmendez23@example.com,+34 621 586 241,Valencia,Cata de Bobal,2024-02-15,2024-01-30,1,si
+C1160,Inés López,lopez.ines@example.org,656257287,Valencia,Cata de Bobal,2024-02-15,2024-01-26,1,X
+C1020,IRENE MARIN,irene.marin@example.org,681487696,Valencia,Blancos del Atlántico,2024-03-14,2024-03-06,1,No
+C1125,Fernando Núñez,,679 695 450,Godella,Blancos del Atlántico,2024-03-14,2024-03-06,0,TRUE
+C1129,Javier Ibáñez,ibanez.javier@example.net,640790569,Valencia,Blancos del Atlántico,2024-03-14,2024-03-11,1,TRUE
+C1136,Lucía Prieto, prieto.lucia@example.org ,682082,Valencia,Blancos del Atlántico,2024-03-14,2024-02-23,0,No
+C1155,Fernando Álvarez,fernando.alvarez@example.com,690048964,Paterna,Blancos del Atlántico,2024-03-14,2024-03-08,1,si
+C1162,Mónica Climent, MCLIMENT@EXAMPLE.NET,639089261,Valencia,Blancos del Atlántico,2024-03-14,2024-03-01,0,
+C1002,Marta Castillo,marta.castillo@example.org,0034661735743,Paterna,Cavas y espumosos,2024-04-11,2024-03-26,1,
+C1005,Héctor Vázquez,,678 078 235,Valencia,Cavas y espumosos,2024-04-11,2024-03-31,0,No
+C1018,Íñigo Torres,,657 701 715,Valencia,Cavas y espumosos,2024-04-11,2024-04-03,0,
+C1023,Andrés Guerrero,guerrero.andres@example.org,+34 695 832 197,Valencia,Cavas y espumosos,2024-04-11,2024-03-23,1,si
+C1032,Silvia Ortega,sortega@example.net,(+34) 684 68 95 00,Valencia,Cavas y espumosos,2024-04-11,2024-04-08,1,Sí
+C1139,Adrián Castro,,624 936 312,Valencia,Cavas y espumosos,2024-04-11,2024-04-06,1,
+C1143,VICENTE PASTOR,,616516231,Valencia,Cavas y espumosos,2024-04-11,29/03/2024,0,Sí
+C1146,Fernando Navarro,,690034864,Valencia,Cavas y espumosos,2024-04-11,2024-04-01,1,X
+C1157,FERNANDO ALVAREZ,fernando.alvarez@example.com,+34 690 048 964,Paterna,Cavas y espumosos,2024-04-11,2024-04-01,1,TRUE
+C1161,carmen muñoz, munoz.carmen@example.org ,(+34) 607 58 77 71,Valencia,Cavas y espumosos,2024-04-11,2024-04-08,1,Sí
+C1015,Verónica Márquez,,617-477-332,Torrent,Monastrell y Alicante,2024-05-16,2024-05-04,0,
+C1025,Laura Boix,boix.laura@example.net,646-997-335,Xirivella,Monastrell y Alicante,2024-05-16,2024-04-30,0,Sí
+C1082,Jesús Guerrero,,0034654821456,Valencia,Monastrell y Alicante,2024-05-16,2024-05-11,0,
+C1083,653 286 326,,,Valencia,Monastrell y Alicante,2024-05-16,2024-05-12,0,X
+C1141,ELENA MARTINEZ,,624204482,Valencia,Monastrell y Alicante,2024-05-16,2024-05-10,1,Sí
+C1159,Inés López, lopez.ines@example.org ,656257287,Valencia,Monastrell y Alicante,2024-05-16,2024-05-09,1,Sí
+C1171,Iván Boix,,610 856 288,Torrent,Monastrell y Alicante,2024-05-16,2024-04-30,1,Sí
+C1001,Marta Castillo,marta.castillo@example.org  ,661735743,Paterna,Generosos de Jerez,2024-06-13,2024-06-01,1,No
+C1026,Laura Boix, BOIX.LAURA@EXAMPLE.NET,(+34) 646 99 73 35,Xirivella,Generosos de Jerez,2024-06-13,2024-05-26,1,si
+C1044,Raquel Prieto,,693 852 580,Xirivella,Generosos de Jerez,2024-06-13,2024-06-07,1,No
+C1055,Adrián Delgado,,671985546,Valencia,Generosos de Jerez,2024-06-13,2024-06-02,0,
+C1087,Cristina Santos,santos.cristina@example.org,624 243 754,Valencia,Generosos de Jerez,2024-06-13,2024-05-28,1,si
+C1105,Jesús Boix,jesusboix82@example.com,681832192,Valencia,Generosos de Jerez,2024-06-13,2024-06-06,0,X
+C1111,Laura Gómez,gomez.laura@example.com,608 907 140,Burjassot,Generosos de Jerez,2024-06-13,2024-06-06,1,Sí
+C1115,Jesús  Jiménez ,jesus.jimenez@example.com,616-479-473,Alboraya,Generosos de Jerez,2024-06-13,2024-06-09,1,No
+C1134,Víctor Castillo,,641987635,Paterna,Generosos de Jerez,2024-06-13,2024-06-03,0,No
+C1169,BEATRIZ DOMINGUEZ,,673899756,Godella,Generosos de Jerez,2024-06-13,2024-06-08,1,
+C1172,Iván Boix,,610 856 288,Torrent,Generosos de Jerez,2024-06-13,2024-06-04,1,si
+C1014,Carmen Gómez,,(+34) 679 54 53 81,Burjassot,Rosados de verano,2024-07-11,2024-06-29,1,No
+C1016,Verónica Márquez,,617 477 332,Torrent,Rosados de verano,2024-07-11,2024-06-28,1,No
+C1075,RUBEN RUIZ,,676 253 492,Valencia,Rosados de verano,2024-07-11,04/07/2024,0,X
+C1106,Jesús Boix, JESUSBOIX82@EXAMPLE.COM,681832192,Valencia,Rosados de verano,2024-07-11,2024-06-29,0,Sí
+C1140,Elena Martínez,,624 204 482,Valencia,Rosados de verano,2024-07-11,2024-06-30,1,TRUE
+C1080,HECTOR LOPEZ,,621 376 037,Valencia,Riojas clásicos,2024-08-08,2024-07-27,1,
+C1092,Alberto Peña,albertopena95@example.net,674929751,Valencia,Riojas clásicos,2024-08-08,2024-07-25,1,Sí
+C1113,Rocío Peña, ROCIO.PENA@EXAMPLE.NET,634280138,Valencia,Riojas clásicos,2024-08-08,2024-07-19,1,
+C1126,Fernando  Núñez ,,679695450,Godella,Riojas clásicos,2024-08-08,2024-07-29,1,X
+C1164,Clara Méndez,claramendez58@example.net,630450,Valencia,Riojas clásicos,2024-08-08,2024-08-01,1,
+C1040,Alberto Moreno,moreno.alberto@example.org,+34 663 723 950,Alboraya,Vinos naturales valencianos,2024-09-05,2024-08-18,1,TRUE
+C1041,Vicente Torres,vtorres@example.org,667 428 604,Valencia,Vinos naturales valencianos,2024-09-05,2024-08-18,1,X
+C1064,Verónica López,,625827390,Xirivella,Vinos naturales valencianos,2024-09-05,01/09/2024,0,X
+C1081,Jesús Guerrero,,654821456,Valencia,Vinos naturales valencianos,2024-09-05,2024-08-31,1,No
+C1088,Cristina Santos,Santos.cristina@example.org,624243754,Valencia,Vinos naturales valencianos,2024-09-05,2024-08-28,1,Sí
+C1097,696106462, joaquinlozano68@example.com ,,Valencia,Vinos naturales valencianos,2024-09-05,2024-08-27,1,No
+C1128,Javier Ibáñez,ibanez.javier@example.net,640790569,Valencia,Vinos naturales valencianos,2024-09-05,2024-08-16,1,si
+C1153,Marta Castillo,castillo.marta@example.com,676263934,Valencia,Vinos naturales valencianos,2024-09-05,2024-08-17,0,
+C1009,Irene Vidal,ividal@example.com,607-681-040,Alboraya,Cata de Bobal,2024-10-03,2024-10-01,1,No
+C1034,Pilar Sanz, PILARSANZ94@EXAMPLE.ORG,681-891-371,Valencia,Cata de Bobal,2024-10-03,2024-10-01,1,
+C1038,Lucía Pastor,lucia.pastor@example.net  ,629 275 243,Valencia,Cata de Bobal,2024-10-03,2024-09-17,1,si
+C1047,fernando garcía,fernandogarcia29@example.org,630091093,Valencia,Cata de Bobal,2024-10-03,22/09/2024,1,si
+C1114,Germán  Sanz ,gsanz@example.org  ,663836151,Valencia,Cata de Bobal,2024-10-03,2024-10-01,1,No
+C1149,amparo serrano,,+34 661 248 156,Burjassot,Cata de Bobal,2024-10-03,2024-09-25,1,Sí
+C1151,HECTOR GALLEGO,gallego.hector@example.org,+34 695 431 652,Valencia,Cata de Bobal,2024-10-03,2024-09-19,0,
+C1154,Mónica Cruz,monicacruz38@example.com,697107256,Valencia,Cata de Bobal,2024-10-03,2024-09-18,0,si
+C1031,Manuel Vidal,vidal.manuel@example.net,696927868,Mislata,Blancos del Atlántico,2024-11-07,2024-10-29,1,X
+C1037,(+34) 649 04 71 28,marta.lopez@example.net,,Valencia,Blancos del Atlántico,2024-11-07,2024-10-22,0,si
+C1089,Martín Pastor, mpastor@example.net ,622223105,Valencia,Blancos del Atlántico,2024-11-07,2024-10-19,1,No
+C1130,Javier Ibáñez,ibanez.javier@example.net,640790569,Valencia,Blancos del Atlántico,2024-11-07,2024-10-31,1,TRUE
+C1152,669694215,iboix@example.com,,Paterna,Blancos del Atlántico,2024-11-07,2024-11-03,0,si
+C1166,Clara Torres,,0034660290846,Valencia,Blancos del Atlántico,2024-11-07,2024-11-01,1,X
+C1094,Elena Martínez,martinez.elena@example.com,0034699805626,Valencia,Cavas y espumosos,2024-12-05,2024-11-28,1,No
+C1148,Amparo  Serrano ,,661248156,Burjassot,Cavas y espumosos,2024-12-05,2024-12-02,1,si
+C1012,Inés Domínguez,inesdominguez40@example.net,670207016,Valencia,Monastrell y Alicante,2025-01-02,2024-12-26,1,
+C1071,Begoña Montesinos,montesinos.begona@example.com,610822078,Valencia,Monastrell y Alicante,2025-01-02,2024-12-20,1,TRUE
+C1096,Oscar Ortega,oscar.ortega@example.com,676-742-662,Valencia,Monastrell y Alicante,2025-01-02,2024-12-15,1,si
+C1098,joaquín lozano,joaquinlozano68@example.com,696106462,Valencia,Monastrell y Alicante,2025-01-02,2024-12-30,1,
+C1122,Raquel Núñez,,602695249,Mislata,Monastrell y Alicante,2025-01-02,2024-12-31,0,X
+C1170,Beatriz Dominguez,,(+34) 673 89 97 56,Godella,Monastrell y Alicante,2025-01-02,2024-12-15,1,
+C1174,(+34) 646 81 05 48,,,Valencia,Monastrell y Alicante,2025-01-02,2024-12-26,1,si
+C1050,Lorena Martí,Lorenamarti50@example.com,644-271-739,Valencia,Generosos de Jerez,2025-01-30,2025-01-24,1,TRUE
+C1058,Lorena Ortega,,632 030 937,Valencia,Generosos de Jerez,2025-01-30,2025-01-25,1,TRUE
+C1091,Pilar Ruiz,pilarruiz5@example.org,(+34) 678 28 41 06,Torrent,Generosos de Jerez,2025-01-30,2025-01-25,1,No
+C1093,Mónica Sanz,msanz@example.org,650939834,Valencia,Generosos de Jerez,2025-01-30,17/01/2025,0,si
+C1127,José Santos,josesantos98@example.org,665 033 349,Valencia,Generosos de Jerez,2025-01-30,2025-01-27,1,
+C1142,Vicente Pastor,,0034616516231,Valencia,Generosos de Jerez,2025-01-30,2025-01-24,1,si
+C1144,Pilar León,,671391559,Alboraya,Generosos de Jerez,2025-01-30,2025-01-17,1,No
+C1021,Andres Guerrero,guerrero.andres@example.org,+34 695 832 197,Valencia,Rosados de verano,2025-02-27,2025-02-09,0,X
+C1085,Sergio  Medina ,,608115562,Valencia,Rosados de verano,2025-02-27,2025-02-11,1,X
+C1103,María Hernández,MARIAHERNANDEZ16@EXAMPLE.ORG,(+34) 630 14 71 95,Valencia,Rosados de verano,2025-02-27,2025-02-17,1,
+C1124,Inés  Pastor ,,676 246 719,Paterna,Rosados de verano,2025-02-27,2025-02-10,0,TRUE
+C1054,mónica torres,torres.monica@example.org,(+34) 625 69 08 77,Torrent,Riojas clásicos,2025-03-27,2025-03-21,1,No
+C1123,Íñigo  Martín ,martin.inigo@example.org,(+34) 688 00 61 67,Valencia,Riojas clásicos,2025-03-27,2025-03-16,1,Sí
+C1147,amparo calvo, CALVO.AMPARO@EXAMPLE.COM,644134327,Valencia,Riojas clásicos,2025-03-27,2025-03-23,1,X
+C1057,Carmen  Cano ,,643280634,Valencia,Vinos naturales valencianos,2025-04-24,05/04/2025,1,X
+C1078,Héctor  Delgado ,hector.delgado@example.net,663254310,Mislata,Vinos naturales valencianos,2025-04-24,2025-04-11,0,Sí
+C1108,Noelia Serrano,Noeliaserrano88@example.com,0034652028457,Valencia,Vinos naturales valencianos,2025-04-24,2025-04-07,1,X
+C1117,Iván  Delgado , IVAN.DELGADO@EXAMPLE.ORG,+34 653 961 367,Xirivella,Vinos naturales valencianos,2025-04-24,15/04/2025,1,
+C1003,Marta Castillo,Marta.castillo@example.org,661735743,Paterna,Cata de Bobal,2025-05-22,2025-05-06,0,
+C1053,Iván Moreno,,617410119,Mislata,Cata de Bobal,2025-05-22,2025-05-13,0,TRUE
+C1061,Lorena Prieto,,617929111,Valencia,Cata de Bobal,2025-05-22,2025-05-19,1,
+C1079,Irene Méndez,mendez.irene@example.com,662570165,Valencia,Cata de Bobal,2025-05-22,2025-05-03,1,
+C1086,Sergio Medina,,608115,Valencia,Cata de Bobal,2025-05-22,2025-05-15,1,Sí
+C1100,Ramón Marín,ramonmarin49@example.net,(+34) 649 47 87 30,Xirivella,Cata de Bobal,2025-05-22,2025-05-16,0,X
+C1135,Lucía Prieto,prieto.lucia@example.org,682082973,Valencia,Cata de Bobal,2025-05-22,2025-05-04,1,No
+C1013,Carmen Gómez,,+34 679 545 381,Burjassot,Blancos del Atlántico,2025-06-26,2025-06-19,1,
+C1048,Clara Cano,ccano@example.com,+34 624 471 746,Valencia,Blancos del Atlántico,2025-06-26,2025-06-18,1,No
+C1073,Paula Pérez,perez.paula@example.com,665 273 543,Mislata,Blancos del Atlántico,2025-06-26,2025-06-18,0,si
+C1137,Begoña Puig,,683572324,Torrent,Blancos del Atlántico,2025-06-26,2025-06-08,1,No
+C1069,Begoña Montesinos,montesinos.begona@example.com,610822078,Valencia,Cavas y espumosos,2025-07-24,2025-07-11,1,X
+C1069,Begoña Montesinos,montesinos.begona@example.com,610822078,Valencia,Cavas y espumosos,2025-07-24,2025-07-11,1,X
+C1116,Ramón Castro,ramoncastro61@example.com,671 678 112,Valencia,Cavas y espumosos,2025-07-24,2025-07-08,1,No
+C1119,Álvaro Márquez,alvaromarquez52@example.org,667-842-711,Xirivella,Cavas y espumosos,2025-07-24,2025-07-16,1,No
+C1132,Beatriz Serrano,beatrizserrano64@example.com,0034637183440,Xirivella,Cavas y espumosos,2025-07-24,2025-07-13,0,
+C1007,Irene Vidal, ividal@example.com ,+34 607 681 040,Alboraya,Monastrell y Alicante,2025-08-28,2025-08-09,1,
+C1010,Fernando Pastor,,640943533,Valencia,Monastrell y Alicante,2025-08-28,2025-08-26,1,Sí
+C1062,Lorena Prieto,,+34 617 929 111,Valencia,Monastrell y Alicante,2025-08-28,2025-08-17,1,No
+C1063,Alberto Lozano,,665198253,Valencia,Monastrell y Alicante,2025-08-28,2025-08-14,1,si
+C1076,Amparo Guerrero, guerrero.amparo@example.com ,697740633,Valencia,Monastrell y Alicante,2025-08-28,2025-08-10,0,TRUE
+C1095,Óscar  Ortega ,oscar.ortega@example.com,676742,Valencia,Monastrell y Alicante,2025-08-28,2025-08-20,1,si
+C1036,Fernando Cano,cano.fernando@example.org,0034687956544,Godella,Generosos de Jerez,2025-10-02,2025-09-23,1,si
+C1066,Laura Martín,laura.martin@example.net,694 672 324,Paterna,Generosos de Jerez,2025-10-02,2025-09-29,1,TRUE
+C1084,Óscar Soler,,(+34) 666 78 50 72,Valencia,Generosos de Jerez,2025-10-02,2025-09-25,1,si
+C1102,María Hernández,mariahernandez16@example.org,630 147 195,Valencia,Generosos de Jerez,2025-10-02,2025-09-22,1,
+C1131,Beatriz Serrano, beatrizserrano64@example.com ,0034637183440,Xirivella,Generosos de Jerez,2025-10-02,2025-09-18,0,
+C1138,Begoña Puig,,0034683572324,Torrent,Generosos de Jerez,2025-10-02,2025-09-27,1,
+C1017,Íñigo  Torres ,,657701715,Valencia,Rosados de verano,2025-10-30,2025-10-14,1,
+C1065,Laura Martín,laura.martin@example.net,694-672-324,Paterna,Rosados de verano,2025-10-30,2025-10-20,1,Sí
+C1074,Paula Pérez,perez.paula@example.com,665273543,Mislata,Rosados de verano,2025-10-30,2025-10-20,1,TRUE
+C1112,Lucía Vázquez,lvazquez@example.com,+34 601 249 552,Valencia,Rosados de verano,2025-10-30,2025-10-18,1,
+C1121,raquel núñez,,602695249,Mislata,Rosados de verano,2025-10-30,2025-10-21,1,Sí
+C1133,Beatriz Serrano,beatrizserrano64@example.com,+34 637 183 440,Xirivella,Rosados de verano,2025-10-30,2025-10-19,1,
+C1104,joaquín sanz,JOAQUIN.SANZ@EXAMPLE.ORG,690429025,Xirivella,Riojas clásicos,2025-11-27,2025-11-09,0,
+C1118,Álvaro Márquez,alvaromarquez52@example.org,667 842 711,Xirivella,Riojas clásicos,2025-11-27,2025-11-09,1,
+C1173,Verónica Sánchez,,684-852-008,Valencia,Riojas clásicos,2025-11-27,2025-11-20,1,No
+C1019,Irene  Marín ,irene.marin@example.org,681487,Valencia,Vinos naturales valencianos,2026-01-01,2025-12-23,1,
+C1049,lorena martí,lorenamarti50@example.com,(+34) 644 27 17 39,Valencia,Vinos naturales valencianos,2026-01-01,2025-12-26,1,Sí
+C1059,Beatriz Pérez,,0034600505061,Godella,Vinos naturales valencianos,2026-01-01,2025-12-17,0,
+C1150,Clara Vidal,cvidal@example.net,+34 634 591 123,Godella,Vinos naturales valencianos,2026-01-01,2025-12-18,0,Sí
+C1024,David Santos,david.santos@example.net  ,619657013,Torrent,Cata de Bobal,2026-02-05,2026-02-01,1,Sí
+C1027,Laura Boix,boix.laura@example.net,(+34) 646 99 73 35,Xirivella,Cata de Bobal,2026-02-05,2026-01-16,1,X
+C1030,Germán Ortega, ortega.german@example.org ,662422010,Paterna,Cata de Bobal,2026-02-05,2026-01-24,1,
+C1045,Raquel Prieto,,693-852-580,Xirivella,Cata de Bobal,2026-02-05,2026-01-18,0,
+C1068,David Medina, DMEDINA@EXAMPLE.ORG,603-127-722,Valencia,Cata de Bobal,2026-02-05,2026-01-26,1,
+C1099,Ramón Marín,ramonmarin49@example.net,649478730,Xirivella,Cata de Bobal,2026-02-05,2026-01-29,1,si
+C1163,Andrés Peña,andres.pena@example.org,+34 652 017 774,Mislata,Cata de Bobal,2026-02-05,2026-01-31,1,TRUE
+C1167,Javier Pastor,,684-550-489,Valencia,Cata de Bobal,2026-02-05,2026-01-17,1,
+C1008,Irene  Vidal ,ividal@example.com,607681040,Alboraya,Blancos del Atlántico,2026-03-12,2026-02-24,1,
+C1060,Sergio Soler, SSOLER@EXAMPLE.COM,602707903,Alboraya,Blancos del Atlántico,2026-03-12,2026-03-06,1,
+C1060,Sergio Soler, SSOLER@EXAMPLE.COM,602707903,Alboraya,Blancos del Atlántico,2026-03-12,2026-03-06,1,
+C1077,inés ortiz,,606007806,Xirivella,Blancos del Atlántico,2026-03-12,2026-03-01,0,
+C1101,Ramón Marín,ramonmarin49@example.net,(+34) 649 47 87 30,Xirivella,Blancos del Atlántico,2026-03-12,2026-03-03,1,si
+C1168,Javier Pastor,,+34 684 550 489,Valencia,Blancos del Atlántico,2026-03-12,2026-03-06,1,
+C1033,SILVIA ORTEGA,sortega@example.net,684689500,Valencia,Cavas y espumosos,2026-04-09,2026-03-25,1,si
+C1052,IVAN MORENO,,617410119,Mislata,Cavas y espumosos,2026-04-09,2026-03-26,0,si
+C1067,0034614560833,rubio.hector@example.net,,Burjassot,Cavas y espumosos,2026-04-09,2026-04-03,1,No
+C1004,Héctor Vázquez,,(+34) 678 07 82 35,Valencia,Monastrell y Alicante,2026-05-07,2026-04-29,0,No
+C1022,Andrés Guerrero,guerrero.andres@example.org,+34 695 832 197,Valencia,Monastrell y Alicante,2026-05-07,2026-04-28,1,X
+C1006,Héctor Vázquez,,(+34) 678 07 82 35,Valencia,Generosos de Jerez,2026-06-11,30/05/2026,0,
+C1035,Fernando  Cano ,cano.fernando@example.org,687956544,Godella,Generosos de Jerez,2026-06-11,2026-05-22,1,Sí
+C1090,martín pastor,mpastor@example.net,622223105,Valencia,Generosos de Jerez,2026-06-11,2026-06-05,1,No
+C1165,Clara Torres,,660-290-846,Valencia,Generosos de Jerez,2026-06-11,2026-05-25,1,si
+C1042,Silvia Ortega,,656 945 441,Valencia,Rosados de verano,2026-07-09,02/07/2026,1,Sí
+C1070,Begoña Montesinos,montesinos.begona@example.com,610822078,Valencia,Rosados de verano,2026-07-09,2026-07-01,1,Sí
+C1072,David Pérez,davidperez87@example.com,0034615313636,Valencia,Rosados de verano,2026-07-09,2026-06-25,1,X
+C1043,Silvia Ortega,,0034656945441,Valencia,Riojas clásicos,2026-08-06,2026-07-25,1,si
+C1056,Adrián Delgado,,671985546,Valencia,Riojas clásicos,2026-08-06,2026-07-17,0,No
+C1107,Noelia Serrano,noeliaserrano88@example.com,652028457,Valencia,Riojas clásicos,2026-08-06,2026-08-02,1,Sí
+C1110,Laura Puig,lpuig@example.net,0034613223423,Torrent,Riojas clásicos,2026-08-06,2026-07-24,1,
+C1120,Álvaro Márquez,ALVAROMARQUEZ52@EXAMPLE.ORG,667842711,Xirivella,Riojas clásicos,2026-08-06,2026-07-29,0,
+C1145,Tomás Ortega,ortega.tomas@example.org,678515867,Valencia,Riojas clásicos,2026-08-06,2026-08-04,1,TRUE
+C1011,Sofia Dominguez, SOFIA.DOMINGUEZ@EXAMPLE.COM,+34 698 813 858,Godella,Cata de Bobal,2026-10-08,2026-09-24,1,Sí
+C1046,630091093,fernandogarcia29@example.org,,Valencia,Cata de Bobal,2026-10-08,2026-10-01,1,TRUE

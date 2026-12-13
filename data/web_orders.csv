@@ -1,0 +1,714 @@
+order_id,line_no,customer_email,customer_name,phone,ordered_at,product_sku,qty,amount_eur,shipping_city,newsletter_optin
+W10073,1,climent.veronica@example.com,Verónica Climent,,2024-01-23,T-002,1,12.90,Valencia,0
+W10245,1,perez.oscar@example.org,Óscar Pérez,665 405 153,2024-01-26,B-003,3,53.40,Alboraya,1
+W10004,1,bdominguez@example.com,Beatriz Domínguez,,2024-03-01,T-001,1,7.50,Godella,0
+W10005,1,bdominguez@example.com,Beatriz Domínguez,,2024-03-14,R-001,1,8.90,Godella,0
+W10006,1,bdominguez@example.com,Beatriz Domínguez,,2024-03-18,T-002,1,12.90,Godella,0
+W10007,1,bdominguez@example.com,Beatriz Domínguez,,2024-03-31,T-001,2,15.00,Godella,0
+W10481,1,fernando.alvarez@example.com,Fernando Álvarez,690048964,2024-04-02,R-001,1,8.90,Paterna,1
+W10481,2,fernando.alvarez@example.com,Fernando Álvarez,690048964,2024-04-02,G-001,1,9.80,Paterna,1
+W10214,1,nuria.iglesias@example.net,Nuria Iglesias,,2024-04-05,T-006,6,324.00,Valencia,
+W10021,1,begona.prieto@example.org,Begoña Prieto,683930103,2024-04-19,B-003,2,35.60,Valencia,1
+W10021,2,begona.prieto@example.org,Begoña Prieto,683930103,2024-04-19,T-004,1,22.00,Valencia,1
+W10022,1,begona.prieto+vinos@example.org,Begona Prieto,683930103,2024-04-23,T-003,1,16.50,Valencia,1
+W10179,1,martin.molina@example.net,Martín Molina,,2024-04-23,T-004,1,22.00,Alboraya,1
+W10179,2,martin.molina@example.net,Martín Molina,,2024-04-23,T-004,6,132.00,Alboraya,1
+W10246,1,perez.oscar@example.org,Óscar  Pérez ,665405153,2024-04-26,B-001,2,13.80,Alboraya,1
+W10180,1,martin.molina@example.net,Martin Molina,,2024-04-29,E-002,2,39.00,Alboraya,1
+W10180,1,martin.molina@example.net,Martin Molina,,2024-04-29,E-002,2,39.00,Alboraya,1
+W10038,1,adrian.moreno@example.com,Adrián Moreno,,2024-04-30,B-004,1,24.00,Valencia,1
+W10062,1,lauralopez6@example.com,Laura López,,2024-04-30,T-006,1,54.00,Valencia,0
+W10062,2,lauralopez6@example.com,Laura López,,2024-04-30,T-006,1,54.00,Valencia,0
+W10215,1,nuria.iglesias@example.net,Nuria Iglesias,,2024-04-30,T-005,3,85.50,Valencia,1
+W10215,2,nuria.iglesias@example.net,Nuria Iglesias,,2024-04-30,T-001,2,15.00,Valencia,1
+W10247,1,perez.oscar@example.org,Óscar Pérez,665-405-153,2024-05-07,B-004,6,144.00,Alboraya,1
+W10277,1,pastor.maria@example.org,María Pastor,609835841,2024-05-08,T-005,6,171.00,Valencia,0
+W10277,2,pastor.maria@example.org,María Pastor,609835841,2024-05-08,T-006,2,108.00,Valencia,0
+W10039,1,adrian.moreno@example.com,adrián moreno,,2024-05-11,B-003,2,35.60,Valencia,0
+W10008,1,bdominguez@example.com,Beatriz Domínguez,,2024-05-17,T-001,1,7.50,Godella,0
+W10074,1,Climent.veronica@example.com,verónica climent,,2024-05-17,G-001,3,29.40,Valencia,
+W10482,1,fernando.alvarez@example.com,Fernando Álvarez,690-048-964,2024-05-17,R-001,1,8.90,Paterna,1
+W10363,1,javiercortes45@example.com,Javier Cortés,,2024-05-22,R-002,1,13.50,Valencia,
+W10009,1,bdominguez@example.com,Beatriz Domínguez,,2024-06-02,T-001,3,22.50,Godella,0
+W10009,2,bdominguez@example.com,Beatriz Domínguez,,2024-06-02,E-001,1,11.90,Godella,0
+W10407,1,vicentegarcia85@example.com,Vicente García,+34 636 815 798,2024-06-02,T-002,2,25.80,Valencia,0
+W10407,2,vicentegarcia85@example.com,Vicente García,+34 636 815 798,2024-06-02,E-001,2,23.80,Valencia,0
+W10116,1,joaquin.ortiz@example.com,Joaquín Ortiz,674680715,2024-06-03,G-003,3,144.00,Mislata,1
+W10059,1,amparo.torres@example.com,Amparo Torres,,2024-06-05,R-001,2,17.80,Valencia,1
+W10075,1,climent.veronica@example.com,Verónica Climent,,2024-06-05,R-001,1,8.90,Valencia,0
+W10075,2,climent.veronica@example.com,Verónica Climent,,2024-06-05,E-002,3,58.50,Valencia,0
+W10075,3,climent.veronica@example.com,Verónica Climent,,2024-06-05,E-001,6,71.40,Valencia,0
+W10216,1,nuria.iglesias@example.net,Nuria Iglesias,,2024-06-09,T-001,1,7.50,Valencia,0
+W10216,2,nuria.iglesias@example.net,Nuria Iglesias,,2024-06-09,T-001,1,7.50,Valencia,0
+W10023,1,,Begoña Prieto,683930103,2024-06-12,T-001,6,45.00,Valencia,1
+W10023,2,,Begoña Prieto,683930103,2024-06-12,T-005,6,171.00,Valencia,1
+W10023,3,,Begoña Prieto,683930103,2024-06-12,T-001,1,7.50,Valencia,1
+W10181,1,martin.molina@example.net  ,Martín Molina,,2024-06-14,T-003,1,16.50,Alboraya,1
+W10181,2,martin.molina@example.net  ,Martín Molina,,2024-06-14,B-004,3,72.00,Alboraya,1
+W10117,1,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,674680715,2024-06-18,G-003,2,96.00,Mislata,0
+W10010,1,bdominguez@example.com,Beatriz Domínguez,,2024-06-20,T-002,6,77.40,Godella,0
+W10010,2,bdominguez@example.com,Beatriz Domínguez,,2024-06-20,T-001,1,7.50,Godella,0
+W10010,3,bdominguez@example.com,Beatriz Domínguez,,2024-06-20,T-002,1,12.90,Godella,0
+W10421,1,hlopez@example.net,héctor lópez,+34 650 850 165,2024-06-20,T-001,1,7.50,Valencia,
+W10118,1,joaquin.ortiz@example.com,Joaquín Ortiz,+34 674 680 715,2024-06-24,B-004,6,144.00,Mislata,1
+W10024,1,,Begoña Prieto,0034683930103,2024-06-26,R-001,2,17.80,Valencia,1
+W10483,1,fernando.alvarez@example.com,Fernando Álvarez,690 048 964,2024-06-27,B-002,6,63.00,Paterna,
+W10182,1,martin.molina@example.net,Martín Molina,,2024-06-30,T-004,1,22.00,Alboraya,
+W10076,1,climent.veronica@example.com,Verónica Climent,,2024-07-01,T-002,2,25.80,Valencia,0
+W10217,1,nuria.iglesias@example.net,Nuria Iglesias,,2024-07-08,T-006,3,162.00,Valencia,1
+W10011,1,bdominguez@example.com,Beatriz Domínguez,,2024-07-15,T-001,1,7.50,Godella,
+W10487,1,munoz.carmen@example.org,carmen muñoz,+34 607 587 771,2024-07-18,T-002,1,12.90,Valencia,1
+W10067,1,hectormontesinos26@example.org,Héctor Montesinos,659514846,2024-07-22,R-002,1,13.50,Godella,0
+W10364,1,javiercortes45@example.com,Javier Cortés,,2024-07-24,T-006,1,54.00,Valencia,0
+W10248,1,perez.oscar@example.org,Óscar Pérez,665405153,2024-07-26,E-003,1,42.00,Alboraya,1
+W10248,2,perez.oscar@example.org,Óscar Pérez,665405153,2024-07-26,B-003,1,17.80,Alboraya,1
+W10183,1,martin.molina@example.net,Martín Molina,,2024-07-27,B-003,1,17.80,Alboraya,1
+W10183,2,martin.molina@example.net,Martín Molina,,2024-07-27,B-001,3,20.70,Alboraya,1
+W10183,3,martin.molina@example.net,Martín Molina,,2024-07-27,B-003,6,106.80,Alboraya,1
+W10468,1,jesus.jimenez@example.com,Jesús Jiménez,(+34) 616 47 94 73,2024-07-28,T-002,1,12.90,Alboraya,0
+W10468,2,jesus.jimenez@example.com,Jesús Jiménez,(+34) 616 47 94 73,2024-07-28,T-005,6,171.00,Alboraya,0
+W10060,1,amparo.torres@example.com,Amparo Torres,,2024-08-05,R-001,1,8.90,Valencia,1
+W10119,1,joaquin.ortiz@example.com,joaquín ortiz,+34 674 680 715,2024-08-05,B-003,2,35.60,Mislata,1
+W10105,1,cortes.david@example.org,David Cortés,649649909,2024-08-06,T-002,2,25.80,Burjassot,1
+W10422,1,hlopez@example.net,Héctor López,650-850-165,2024-08-11,T-001,1,7.50,Valencia,0
+W10249,1,perez.oscar@example.org,Oscar Perez,+34 665 405 153,2024-08-14,T-006,2,108.00,Alboraya,1
+W10408,1,vicentegarcia85@example.com,Vicente García,+34 636 815 798,2024-08-19,E-002,3,58.50,Valencia,
+W10408,2,vicentegarcia85@example.com,Vicente García,+34 636 815 798,2024-08-19,T-002,1,12.90,Valencia,
+W10103,1,silvia.ramos@example.org,Silvia Ramos,0034690229413,2024-08-20,G-002,1,14.20,Valencia,
+W10365,1,javiercortes45@example.com,Javier Cortés,,2024-08-24,R-002,1,13.50,Valencia,0
+W10365,2,javiercortes45@example.com,Javier Cortés,,2024-08-24,R-001,1,8.90,Valencia,0
+W10184,1,martin.molina@example.net,Martín Molina,,2024-08-28,B-002,6,63.00,Alboraya,1
+W10484,1,lopez.ines@example.org,Ines Lopez,,2024-08-29,R-002,1,13.50,Valencia,1
+W10120,1,joaquin.ortiz@example.com,Joaquín Ortiz,674680715,2024-09-01,T-002,6,77.40,Mislata,1
+W10185,1,martin.molina@example.net,Martín Molina,,2024-09-06,B-003,1,17.80,Alboraya,1
+W10121,1,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,674-680-715,2024-09-07,T-001,1,7.50,Mislata,1
+W10121,2,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,674-680-715,2024-09-07,G-001,3,29.40,Mislata,1
+W10278,1,pastor.maria@example.org,María Pastor,609835841,2024-09-11,T-006,1,54.00,Valencia,0
+W10122,1,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,674680715,2024-09-19,T-006,2,108.00,Mislata,1
+W10492,1,tgarrido@example.com,Íñigo Garrido,,2024-09-24,B-003,3,53.40,Valencia,0
+W10492,2,tgarrido@example.com,Íñigo Garrido,,2024-09-24,T-005,3,85.50,Valencia,0
+W10189,1,jiglesias@example.org,Jesús Iglesias,(+34) 636 57 66 15,2024-09-30,T-005,3,85.50,Burjassot,0
+W10189,2,jiglesias@example.org,Jesús Iglesias,(+34) 636 57 66 15,2024-09-30,T-006,1,54.00,Burjassot,0
+W10335,1,mariagarrido69@example.com,maría garrido,662118233,2024-10-02,T-002,1,12.90,Godella,0
+W10106,1,cortes.david@example.org,DAVID CORTES,0034649649909,2024-10-06,B-003,1,17.80,Burjassot,1
+W10374,1,inigocliment79@example.org,Íñigo Climent,655647292,2024-10-07,B-001,6,41.40,Valencia,1
+W10259,1,pilar.lopez@example.net,pilar lópez,(+34) 656 54 31 02,2024-10-10,R-001,6,53.40,Valencia,1
+W10366,1,javiercortes45@example.com,Javier Cortés,,2024-10-12,R-002,6,81.00,Valencia,0
+W10366,2,javiercortes45@example.com,Javier Cortés,,2024-10-12,R-002,1,13.50,Valencia,0
+W10366,3,javiercortes45@example.com,Javier Cortés,,2024-10-12,R-002,2,27.00,Valencia,0
+W10123,1,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,674-680-715,2024-10-20,E-001,1,11.90,Mislata,0
+W10485,1,lopez.ines@example.org,Inés López,,2024-10-23,B-004,1,24.00,Valencia,1
+W10401,1,smedina@example.net,Sergio Medina,,2024-11-06,T-002,3,38.70,Valencia,1
+W10401,2,smedina@example.net,Sergio Medina,,2024-11-06,T-001,2,15.00,Valencia,1
+W10204,1,martinez.adrian@example.net,Adrián Martínez,,2024-11-08,T-005,1,28.50,Torrent,0
+W10124,1,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,674 680 715,2024-11-10,G-003,3,144.00,Mislata,1
+W10061,1,Amparo.torres@example.com,Amparo Torres,,2024-11-12,R-001,1,8.90,Valencia,1
+W10125,1,joaquin.ortiz+vinos@example.com,Joaquín Ortiz,+34 674 680 715,2024-11-26,G-002,2,28.40,Mislata,0
+W10367,1,javiercortes45@example.com,Javier Cortés,,2024-11-28,R-001,1,8.90,Valencia,0
+W10126,1,joaquin.ortiz+vinos@example.com,Joaquin Ortiz,674680715,2024-11-29,G-001,3,29.40,Mislata,1
+W10126,2,joaquin.ortiz+vinos@example.com,Joaquin Ortiz,674680715,2024-11-29,G-001,1,9.80,Mislata,1
+W10188,1,fmartin@example.com,Fernando Martín,699856984,2024-11-29,E-001,1,11.90,Mislata,
+W10188,2,fmartin@example.com,Fernando Martín,699856984,2024-11-29,R-002,1,13.50,Mislata,
+W10269,1,rocioibanez21@example.net,Rocío  Ibáñez ,+34 684 143 842,2024-12-02,B-001,1,6.90,Valencia,1
+W10104,1,silvia.ramos+vinos@example.org,Silvia Ramos,690-229-413,2024-12-08,G-002,2,28.40,Valencia,0
+W10104,2,silvia.ramos+vinos@example.org,Silvia Ramos,690-229-413,2024-12-08,G-002,1,14.20,Valencia,0
+W10369,1,rociogil69@example.net,Rocío Gil,+34 657 790 714,2024-12-19,G-002,3,42.60,Valencia,
+W10409,1,javier.moreno@example.com,Javier Moreno,,2024-12-20,B-001,6,41.40,Valencia,0
+W10063,1,lauralopez6@example.com,Laura López,,2024-12-22,T-005,2,57.00,Valencia,
+W10063,2,lauralopez6@example.com,Laura López,,2024-12-22,T-006,1,54.00,Valencia,
+W10063,3,lauralopez6@example.com,Laura López,,2024-12-22,B-003,3,53.40,Valencia,
+W10289,1,,Jesús Ibáñez,634843443,2024-12-28,E-001,3,35.70,Godella,0
+W10368,1,javiercortes45@example.com,Javier Cortés,,2024-12-28,R-001,6,53.40,Valencia,
+W10368,2,javiercortes45@example.com,Javier Cortés,,2024-12-28,R-002,1,13.50,Valencia,
+W10486,1,lopez.ines@example.org,Inés  López ,,2025-01-06,B-004,2,48.00,Valencia,
+W10486,2,lopez.ines@example.org,Inés  López ,,2025-01-06,B-003,2,35.60,Valencia,
+W10203,1,@example.com,Sergio Peña,683885160,2025-01-20,T-002,2,25.80,Valencia,1
+W10040,1,adrian.moreno@example.com,Adrián Moreno,,2025-01-21,R-002,1,13.50,Valencia,1
+W10040,2,adrian.moreno@example.com,Adrián Moreno,,2025-01-21,G-003,3,144.00,Valencia,1
+W10040,3,adrian.moreno@example.com,Adrián Moreno,,2025-01-21,B-004,1,24.00,Valencia,1
+W10107,1,david.cortes@example.com,David Cortés,649649909,2025-01-24,T-003,3,49.50,Burjassot,1
+W10144,1,nsanz@example.net,Noelia Sanz,+34 663 605 766,2025-01-25,E-002,1,19.50,Valencia,1
+W10359,1,javierlozano84@example.net,Javier Lozano,,2025-01-26,R-001,2,17.80,Valencia,1
+W10359,2,javierlozano84@example.net,Javier Lozano,,2025-01-26,E-003,1,42.00,Valencia,1
+W10370,1,rociogil69@example.net,ROCIO GIL,+34 657 790 714,2025-01-26,G-003,2,96.00,Valencia,0
+W10400,1,romero.oscar@example.net,Óscar Romero,609 480 141,2025-01-29,E-002,1,19.50,Valencia,0
+W10186,1,martin.molina@example.net,Martin Molina,,2025-02-05,B-001,2,13.80,Alboraya,1
+W10394,1,ddelgado@example.org,David Delgado,,2025-02-12,T-002,1,12.90,Valencia,0
+W10394,2,ddelgado@example.org,David Delgado,,2025-02-12,T-001,6,45.00,Valencia,0
+W10394,3,ddelgado@example.org,David Delgado,,2025-02-12,E-001,1,11.90,Valencia,0
+W10440,1,martinez.elena@example.com,Elena Martínez,699805626,2025-02-12,B-001,6,41.40,Valencia,0
+W10440,2,martinez.elena@example.com,Elena Martínez,699805626,2025-02-12,B-002,1,10.50,Valencia,0
+W10426,1,jguerrero@example.com,Jesús Guerrero,,2025-02-17,B-001,1,6.90,Valencia,0
+W10110,1,sgallego@example.org,Sofía Gallego,632-421-024,2025-02-20,R-002,2,27.00,Valencia,0
+W10110,2,sgallego@example.org,Sofía Gallego,632-421-024,2025-02-20,R-001,1,8.90,Valencia,0
+W10110,3,sgallego@example.org,Sofía Gallego,632-421-024,2025-02-20,R-001,2,17.80,Valencia,0
+W10305,1,davidsanchez22@example.net,David Sánchez,639718707,2025-02-25,E-002,6,117.00,Godella,1
+W10041,1,adrian.moreno@example.com,Adrián Moreno,,2025-03-02,B-003,1,17.80,Valencia,1
+W10041,2,adrian.moreno@example.com,Adrián Moreno,,2025-03-02,T-005,2,57.00,Valencia,1
+W10286,1,cristina.hernandez@example.net,Cristina Hernández,638578652,2025-03-03,R-002,2,27.00,Burjassot,
+W10360,1,javierlozano84@example.net,Javier Lozano,,2025-03-03,R-002,2,27.00,Valencia,
+W10003,1,jpastor@example.org,Javier Pastor,641-928-327,2025-03-04,E-001,1,11.90,Valencia,1
+W10190,1,jiglesias@example.org,Jesús Iglesias,636-576-615,2025-03-09,T-004,1,22.00,Burjassot,0
+W10312,1,jesus.blanco@example.net,Jesús Blanco,603311907,2025-03-10,R-002,2,27.00,Valencia,0
+W10250,1,perez.oscar@example.org,Óscar Pérez,665405153,2025-03-12,G-001,2,19.60,Alboraya,
+W10371,1,lucia.ortega@example.net,Lucía Ortega,,2025-03-12,T-001,1,7.50,Valencia,1
+W10441,1,martinez.elena@example.com,Elena Martínez,(+34) 699 80 56 26,2025-03-22,R-002,3,40.50,Valencia,0
+W10493,1,tgarrido@example.com  ,Íñigo Garrido,,2025-03-29,B-004,6,144.00,Valencia,0
+W10493,2,tgarrido@example.com  ,Íñigo Garrido,,2025-03-29,E-001,3,35.70,Valencia,0
+W10097,1,silviaferrer40@example.org,Silvia  Ferrer ,,2025-03-30,T-002,2,25.80,Valencia,
+W10221,1,andresgallego47@example.org,Andrés Gallego,659051518,2025-04-01,T-005,2,57.00,Torrent,0
+W10169,1,Oscar.mendez@example.org,Óscar Méndez,,2025-04-04,T-001,6,45.00,Godella,1
+W10194,1,ana.blanco@example.net,Ana Blanco,,2025-04-10,T-001,1,7.50,Godella,0
+W10194,2,ana.blanco@example.net,Ana Blanco,,2025-04-10,T-004,2,44.00,Godella,0
+W10194,3,ana.blanco@example.net,Ana Blanco,,2025-04-10,R-001,3,26.70,Godella,0
+W10160,1,mruiz@example.net,Mónica Ruiz,,2025-04-11,E-001,2,23.80,Valencia,1
+W10141,1,tomasboix54@example.net,Tomás Boix,+34 604 499 727,2025-04-20,T-002,3,38.70,Valencia,
+W10141,2,tomasboix54@example.net,Tomás Boix,+34 604 499 727,2025-04-20,E-001,1,11.90,Valencia,
+W10391,1,puig.raquel@example.org,Raquel Puig,+34 671 837 645,2025-04-21,R-002,2,27.00,Paterna,0
+W10287,1,,Cristina Hernández,638 578 652,2025-04-23,R-002,2,27.00,Burjassot,0
+W10415,1,amparomoreno98@example.com,Amparo Moreno,+34 697 339 776,2025-04-24,E-003,1,42.00,Valencia,1
+W10012,1,ivanboix69@example.net,Iván Boix,,2025-04-27,T-002,2,25.80,Torrent,
+W10458,1,,Jesús Boix,+34 681 832 192,2025-05-03,T-001,2,15.00,Valencia,1
+W10340,1,martacastillo70@example.org,Marta Castillo,(+34) 621 85 01 63,2025-05-04,T-003,2,33.00,Valencia,0
+W10296,1,tomascliment14@example.org,Tomás Climent,+34 688 728 743,2025-05-13,T-002,2,25.80,Valencia,
+W10442,1,martinez.elena@example.com,Elena Martínez,699805626,2025-05-15,T-001,1,7.50,Valencia,0
+W10442,2,martinez.elena@example.com,Elena Martínez,699805626,2025-05-15,E-001,2,23.80,Valencia,0
+W10442,3,martinez.elena@example.com,Elena Martínez,699805626,2025-05-15,B-002,1,10.50,Valencia,0
+W10260,1,pilar.lopez@example.net,Pilar López,656 543 102,2025-05-31,R-002,3,40.50,Valencia,1
+W10260,2,pilar.lopez@example.net,Pilar López,656 543 102,2025-05-31,R-002,1,13.50,Valencia,1
+W10260,3,pilar.lopez@example.net,Pilar López,656 543 102,2025-05-31,R-001,2,17.80,Valencia,1
+W10236,1,sofia.gomez@example.com,Sofía Gómez,,2025-06-04,T-006,6,324.00,Valencia,1
+W10192,1,ruben.mendez@example.org,Rubén Méndez,,2025-06-12,T-005,1,28.50,Valencia,0
+W10423,1,hlopez@example.net,Hector Lopez,650 850 165,2025-06-13,T-001,1,7.50,Valencia,0
+W10427,1,nuriamarti48@example.org,Nuria Martí,681788479,2025-06-16,B-001,1,6.90,Valencia,1
+W10427,2,nuriamarti48@example.org,Nuria Martí,681788479,2025-06-16,B-001,1,6.90,Valencia,1
+W10193,1,ruben.mendez@example.org,rubén méndez,,2025-06-17,T-005,3,85.50,Valencia,0
+W10094,1,serrano.alvaro@example.net,Álvaro  Serrano ,,2025-06-19,E-002,1,19.50,Valencia,
+W10170,1,oscar.mendez@example.org,Óscar Méndez,,2025-06-21,T-004,2,44.00,Godella,1
+W10187,1,martin.molina@example.net,Martín Molina,,2025-06-28,T-003,2,33.00,Alboraya,1
+W10443,1, MARTINEZ.ELENA@EXAMPLE.COM,Elena Martínez,699 805 626,2025-07-02,B-001,1,6.90,Valencia,0
+W10443,2, MARTINEZ.ELENA@EXAMPLE.COM,Elena Martínez,699 805 626,2025-07-02,B-002,1,10.50,Valencia,0
+W10443,3, MARTINEZ.ELENA@EXAMPLE.COM,Elena Martínez,699 805 626,2025-07-02,G-001,2,19.60,Valencia,0
+W10341,1,martacastillo70@example.org,Marta Castillo,621850163,2025-07-06,B-004,1,24.00,Valencia,0
+W10420,1,jesusferrer73@example.net,Jesús Ferrer,651240568,2025-07-07,G-002,1,14.20,Burjassot,1
+W10420,2,jesusferrer73@example.net,Jesús Ferrer,651240568,2025-07-07,T-001,6,45.00,Burjassot,1
+W10361,1,javierlozano84@example.net,Javier Lozano,,2025-07-10,G-002,6,85.20,Valencia,1
+W10379,1,amparo.soler@example.com,Amparo Soler,649647598,2025-07-28,T-002,2,25.80,Valencia,1
+W10428,1,nuriamarti48@example.org,Nuria Martí,+34 681 788 479,2025-08-02,R-002,1,13.50,Valencia,1
+W10324,1, HECTORRUIZ58@EXAMPLE.COM,Héctor Ruiz,630469901,2025-08-07,T-001,1,7.50,Paterna,0
+W10324,2, HECTORRUIZ58@EXAMPLE.COM,Héctor Ruiz,630469901,2025-08-07,T-001,2,15.00,Paterna,0
+W10324,3, HECTORRUIZ58@EXAMPLE.COM,Héctor Ruiz,630469901,2025-08-07,T-002,2,25.80,Paterna,0
+W10044,1,tgarrido@example.com,Tomás Garrido,,2025-08-15,R-001,2,17.80,Valencia,0
+W10013,1,ivanboix69@example.net,Iván Boix,,2025-08-16,T-001,6,45.00,Torrent,0
+W10291,1,lorenagallego93@example.org,Lorena Gallego,(+34) 686 65 24 04,2025-08-17,E-001,1,11.90,Mislata,0
+W10291,2,lorenagallego93@example.org,Lorena Gallego,(+34) 686 65 24 04,2025-08-17,T-002,2,25.80,Mislata,0
+W10057,1,gil.alvaro@example.org,Álvaro Gil,,2025-08-21,R-002,3,40.50,Valencia,0
+W10057,2,gil.alvaro@example.org,Álvaro Gil,,2025-08-21,T-001,1,7.50,Valencia,0
+W10045,1,tgarrido@example.com,TOMAS GARRIDO,,2025-08-25,T-002,2,25.80,Valencia,0
+W10045,2,tgarrido@example.com,TOMAS GARRIDO,,2025-08-25,E-001,6,71.40,Valencia,0
+W10406,1,david.leon@example.org,David León,,2025-08-26,T-005,2,57.00,Valencia,0
+W10406,2,david.leon@example.org,David León,,2025-08-26,T-003,1,16.50,Valencia,0
+W10222,1,fortega@example.org,Fernando Ortega,625462914,2025-08-30,T-005,1,28.50,Valencia,
+W10274,1,jnunez@example.com,Jesús Núñez,,2025-08-30,B-002,2,21.00,Valencia,1
+W10223,1,fortega@example.org,Fernando Ortega,625462914,2025-08-31,T-005,1,28.50,Valencia,0
+W10223,2,fortega@example.org,Fernando Ortega,625462914,2025-08-31,T-006,1,54.00,Valencia,0
+W10402,1,smedina@example.net,Sergio Medina,,2025-08-31,T-002,1,12.90,Valencia,1
+W10327,1,elenasoler43@example.com,Elena Soler,631739363,2025-09-02,B-004,2,48.00,Xirivella,1
+W10325,1,hruiz@example.com,Héctor Ruiz,630 469 901,2025-09-03,T-002,1,12.90,Paterna,
+W10325,2,hruiz@example.com,Héctor Ruiz,630 469 901,2025-09-03,T-002,1,12.90,Paterna,
+W10444,1,martinez.elena@example.com,Elena Martínez,699805626,2025-09-03,B-002,1,10.50,Valencia,0
+W10314,1,ccruz@example.com,Clara Cruz,+34 643 959 953,2025-09-06,E-002,6,117.00,Valencia,1
+W10410,1,alvarosoler4@example.com,Álvaro Soler,616 893 639,2025-09-07,T-006,1,54.00,Valencia,0
+W10410,2,alvarosoler4@example.com,Álvaro Soler,616 893 639,2025-09-07,B-004,2,48.00,Valencia,0
+W10043,1,sergiocliment50@example.org,Sergio Climent,687234309,2025-09-11,T-002,1,12.90,Paterna,1
+W10322,1,calvo.ines@example.com,Inés Calvo,,2025-09-13,T-001,2,15.00,Burjassot,1
+W10322,2,calvo.ines@example.com,Inés Calvo,,2025-09-13,T-001,2,15.00,Burjassot,1
+W10362,1,JAVIERLOZANO84@EXAMPLE.NET,Javier Lozano,,2025-09-16,B-004,1,24.00,Valencia,1
+W10362,2,JAVIERLOZANO84@EXAMPLE.NET,Javier Lozano,,2025-09-16,R-001,1,8.90,Valencia,1
+W10342,1,martacastillo70@example.org,Marta Castillo,621 850 163,2025-09-21,B-004,2,48.00,Valencia,0
+W10342,2,martacastillo70@example.org,Marta Castillo,621 850 163,2025-09-21,B-001,2,13.80,Valencia,0
+W10342,3,martacastillo70@example.org,Marta Castillo,621 850 163,2025-09-21,B-001,2,13.80,Valencia,0
+W10343,1,martacastillo70@example.org  ,Marta Castillo,+34 621 850 163,2025-09-22,B-004,2,48.00,Valencia,
+W10343,2,martacastillo70@example.org  ,Marta Castillo,+34 621 850 163,2025-09-22,B-004,3,72.00,Valencia,
+W10014,1,ivanboix69@example.net,Iván Boix,,2025-09-24,T-002,1,12.90,Torrent,0
+W10165,1,,Amparo Puig,671 138 267,2025-09-26,E-001,2,23.80,Torrent,1
+W10165,2,,Amparo Puig,671 138 267,2025-09-26,E-002,1,19.50,Torrent,1
+W10165,3,,Amparo Puig,671 138 267,2025-09-26,E-002,6,117.00,Torrent,1
+W10171,1,oscar.mendez@example.org,Oscar Mendez,,2025-09-27,T-004,1,22.00,Godella,1
+W10171,2,oscar.mendez@example.org,Oscar Mendez,,2025-09-27,T-002,6,77.40,Godella,1
+W10166,1,amparo.puig@example.com,Amparo Puig,+34 671 138 267,2025-09-30,E-002,1,19.50,Torrent,1
+W10166,2,amparo.puig@example.com,Amparo Puig,+34 671 138 267,2025-09-30,E-001,6,71.40,Torrent,1
+W10275,1,jnunez@example.com,Jesus Nunez,,2025-09-30,R-001,2,17.80,Valencia,1
+W10058,1,gil.alvaro@example.org,Álvaro Gil,,2025-10-02,R-002,1,13.50,Valencia,0
+W10456,1,JOAQUIN.SANZ@EXAMPLE.ORG,Joaquín Sanz,690429025,2025-10-02,T-001,3,22.50,Xirivella,0
+W10161,1,MRUIZ@EXAMPLE.NET,Mónica  Ruiz ,,2025-10-03,E-001,1,11.90,Valencia,1
+W10161,2,MRUIZ@EXAMPLE.NET,Mónica  Ruiz ,,2025-10-03,R-002,2,27.00,Valencia,1
+W10162,1,mruiz@example.net,Mónica Ruiz,,2025-10-07,E-002,1,19.50,Valencia,1
+W10272,1,silviacastro92@example.net,Silvia Castro,,2025-10-08,T-001,1,7.50,Mislata,1
+W10272,2,silviacastro92@example.net,Silvia Castro,,2025-10-08,B-002,3,31.50,Mislata,1
+W10411,1,alvarosoler4@example.com,Álvaro Soler,0034616893639,2025-10-08,B-004,2,48.00,Valencia,0
+W10375,1,cruz.pilar@example.org,Pilar Cruz,+34 670 267 288,2025-10-09,E-001,1,11.90,Valencia,0
+W10380,1,amparo.soler@example.com,Amparo Soler,+34 649 647 598,2025-10-10,R-001,1,8.90,Valencia,1
+W10046,1,tgarrido@example.com  ,Tomás Garrido,,2025-10-12,R-001,2,17.80,Valencia,
+W10167,1,amparo.puig@example.com,Amparo Puig,671138267,2025-10-12,E-002,1,19.50,Torrent,1
+W10047,1,tgarrido@example.com,Tomás Garrido,,2025-10-13,B-001,1,6.90,Valencia,0
+W10218,1, MARTI.TOMAS@EXAMPLE.NET,Tomás Martí,607151820,2025-10-14,B-004,1,24.00,Valencia,
+W10460,1,cristina.ramos@example.org,Cristina Ramos,611 207 545,2025-10-15,G-001,1,9.80,Valencia,0
+W10042,1,adrian.moreno@example.com,Adrián Moreno,,2025-10-16,T-006,1,54.00,Valencia,
+W10354,1,ivan.lozano@example.com,Iván Lozano,623692929,2025-10-18,B-004,1,24.00,Xirivella,0
+W10354,1,ivan.lozano@example.com,Iván Lozano,623692929,2025-10-18,B-004,1,24.00,Xirivella,0
+W10388,1,moreno.lucia@example.com,Lucía Moreno,621442703,2025-10-20,T-001,1,7.50,Valencia,0
+W10320,1,victor.boix@example.net,VICTOR BOIX,,2025-10-23,G-002,3,42.60,Valencia,1
+W10461,1,cristina.ramos@example.org,CRISTINA RAMOS,611207545,2025-10-23,T-001,6,45.00,Valencia,1
+W10461,2,cristina.ramos@example.org,CRISTINA RAMOS,611207545,2025-10-23,T-001,2,15.00,Valencia,1
+W10172,1, OSCAR.MENDEZ@EXAMPLE.ORG,Óscar Méndez,,2025-10-24,T-001,1,7.50,Godella,1
+W10172,2, OSCAR.MENDEZ@EXAMPLE.ORG,Óscar Méndez,,2025-10-24,T-003,1,16.50,Godella,1
+W10384,1,jrubio@example.org,Javier Rubio,640649308,2025-10-24,B-001,1,6.90,Valencia,1
+W10416,1,amparomoreno98@example.com,Amparo Moreno,697339776,2025-10-24,E-002,1,19.50,Valencia,
+W10001,1,pendiente@,CLARA TORRES,695931034,2025-10-26,R-001,6,53.40,Valencia,
+W10424,1,,Hector Lopez,650850165,2025-10-26,T-001,3,22.50,Valencia,
+W10424,2,,Hector Lopez,650850165,2025-10-26,T-001,6,45.00,Valencia,
+W10100,1,sofia.romero@example.com,Sofía Romero,,2025-10-28,T-001,1,7.50,Valencia,0
+W10307,1,nsanchez@example.net,Noelia Sánchez,,2025-10-29,B-003,6,106.80,Valencia,1
+W10098,1,silviaferrer40@example.org,Silvia Ferrer,,2025-11-03,T-001,1,7.50,Valencia,0
+W10098,2,silviaferrer40@example.org,Silvia Ferrer,,2025-11-03,T-002,1,12.90,Valencia,0
+W10477,1,monicacruz38@example.com,Mónica Cruz,,2025-11-04,G-002,2,28.40,Valencia,1
+W10477,2,monicacruz38@example.com,Mónica Cruz,,2025-11-04,T-001,2,15.00,Valencia,1
+W10494,1,tgarrido@example.com,Íñigo Garrido,,2025-11-04,B-001,1,6.90,Valencia,
+W10231,1,martavidal57@example.net,Marta Vidal,,2025-11-06,R-001,1,8.90,Torrent,
+W10231,2,martavidal57@example.net,Marta Vidal,,2025-11-06,G-002,2,28.40,Torrent,
+W10231,3,martavidal57@example.net,Marta Vidal,,2025-11-06,T-001,6,45.00,Torrent,
+W10437,1,albertopena95@example.net,Alberto Peña,,2025-11-07,E-002,1,19.50,Valencia,1
+W10232,1,martavidal57@example.net,Marta Vidal,,2025-11-08,R-001,2,17.80,Torrent,0
+W10195,1,ana.blanco@example.net,Ana Blanco,,2025-11-09,T-006,2,108.00,Godella,0
+W10195,2,ana.blanco@example.net,Ana Blanco,,2025-11-09,T-001,1,7.50,Godella,0
+W10405,1,javier.jimenez@example.org,Javier Jiménez,0034627033521,2025-11-09,T-002,1,12.90,Burjassot,1
+W10219,1,marti.tomas@example.net,Tomás Martí,+34 607 151 820,2025-11-10,T-001,1,7.50,Valencia,0
+W10419,1,Martin.garcia@example.com,Martín García,670272785,2025-11-12,R-001,1,8.90,Valencia,0
+W10419,2,Martin.garcia@example.com,Martín García,670272785,2025-11-12,T-002,2,25.80,Valencia,0
+W10419,3,Martin.garcia@example.com,Martín García,670272785,2025-11-12,R-001,1,8.90,Valencia,0
+W10025,1,marti.lucia@example.com,Lucía Martí,699 737 631,2025-11-18,E-002,1,19.50,Valencia,0
+W10313,1,jesus.blanco@example.net,Jesús  Blanco ,603-311-907,2025-11-19,T-005,6,171.00,Valencia,0
+W10385,1,jrubio@example.org,Javier Rubio,0034640649308,2025-11-19,T-001,3,22.50,Valencia,1
+W10254,1,gil.noelia@example.com,Noelia Gil,,2025-11-20,T-002,1,12.90,Valencia,1
+W10026,1,marti.lucia@example.com,Lucía Martí,699 737 631,2025-11-22,E-001,6,71.40,Valencia,1
+W10026,2,marti.lucia@example.com,Lucía Martí,699 737 631,2025-11-22,B-001,6,41.40,Valencia,1
+W10395,1,nunez.laura@example.net,Laura Núñez,+34 624 077 848,2025-11-25,T-006,1,54.00,Valencia,0
+W10395,2,nunez.laura@example.net,Laura Núñez,+34 624 077 848,2025-11-25,T-006,2,108.00,Valencia,0
+W10297,1,,Tomás Climent,688 728 743,2025-11-26,E-002,1,19.50,Valencia,0
+W10413,1,,Adrián Delgado,688 608 680,2025-11-28,B-001,2,13.80,Valencia,0
+W10235,1,smarin@example.net,Silvia Marín,640758181,2025-12-06,E-003,1,42.00,Valencia,1
+W10447,1,joaquinlozano68@example.com,Joaquín Lozano,,2025-12-07,T-001,1,7.50,Valencia,0
+W10372,1,cruz.javier@example.org,javier cruz,,2025-12-09,B-003,3,53.40,Mislata,1
+W10276,1,jnunez@example.com,Jesus Nunez,,2025-12-10,B-001,2,13.80,Valencia,1
+W10429,1,nuriamarti48@example.org,nuria martí,681788479,2025-12-10,B-001,2,13.80,Valencia,1
+W10196,1,francisco.climent@example.com,Francisco Climent,,2025-12-14,B-001,1,6.90,Valencia,1
+W10315,1,ccruz@example.com,Clara Cruz,643 959 953,2025-12-20,T-002,2,25.80,Valencia,1
+W10315,2,ccruz@example.com,Clara Cruz,643 959 953,2025-12-20,T-001,1,7.50,Valencia,1
+W10316,1,ccruz@example.com,Clara Cruz,643959953,2025-12-23,T-001,3,22.50,Valencia,1
+W10255,1,gil.noelia@example.com  ,Noelia Gil,,2025-12-24,T-002,1,12.90,Valencia,1
+W10255,2,gil.noelia@example.com  ,Noelia Gil,,2025-12-24,R-002,1,13.50,Valencia,1
+W10466,1,rocio.pena@example.net,Rocío Peña,634 280 138,2025-12-24,B-001,2,13.80,Valencia,0
+W10471,1,ivan.delgado@example.org,Iván Delgado,,2025-12-28,T-001,2,15.00,Xirivella,0
+W10448,1,joaquinlozano68@example.com,joaquín lozano,,2025-12-29,T-002,3,38.70,Valencia,0
+W10449,1,joaquinlozano68@example.com,Joaquín Lozano,,2025-12-30,B-001,1,6.90,Valencia,
+W10449,2,joaquinlozano68@example.com,Joaquín Lozano,,2025-12-30,T-002,1,12.90,Valencia,
+W10392,1,puig.raquel@example.org,Raquel Puig,671837645,2025-12-31,E-002,1,19.50,Paterna,0
+W10092,1,cpuig@example.org,Cristina Puig,684-987-769,2026-01-02,T-006,1,54.00,Mislata,0
+W10450,1,joaquinlozano68@example.com,Joaquin Lozano,,2026-01-03,T-001,1,7.50,Valencia,0
+W10048,1,tgarrido@example.com,Tomás Garrido,,2026-01-04,R-002,1,13.50,Valencia,0
+W10048,2,tgarrido@example.com,Tomás Garrido,,2026-01-04,R-001,2,17.80,Valencia,0
+W10300,1,vicentemolina52@example.net,Vicente Molina,645933272,2026-01-04,T-002,1,12.90,Valencia,0
+W10300,2,vicentemolina52@example.net,Vicente Molina,645933272,2026-01-04,T-002,1,12.90,Valencia,0
+W10344,1,mcastillo@example.net,Marta Castillo,621-850-163,2026-01-06,T-005,1,28.50,Valencia,0
+W10344,2,mcastillo@example.net,Marta Castillo,621-850-163,2026-01-06,B-003,1,17.80,Valencia,0
+W10386,1,jrubio@example.org,Javier Rubio,640649308,2026-01-10,T-001,1,7.50,Valencia,1
+W10328,1,elenasoler43@example.com,Elena Soler,631739363,2026-01-13,R-001,1,8.90,Xirivella,0
+W10173,1,oscar.mendez@example.org,Óscar Méndez,,2026-01-15,T-006,3,162.00,Godella,1
+W10317,1,,clara cruz,+34 643 959 953,2026-01-19,G-001,1,9.80,Valencia,0
+W10233,1,martavidal57@example.net,Marta Vidal,,2026-01-21,B-001,1,6.90,Torrent,0
+W10233,2,martavidal57@example.net,Marta Vidal,,2026-01-21,T-001,1,7.50,Torrent,0
+W10373,1,cruz.javier@example.org,Javier Cruz,,2026-01-22,B-001,3,20.70,Mislata,1
+W10018,1,nunez.monica@example.net,Mónica Núñez,689-638-346,2026-01-27,T-002,2,25.80,Valencia,1
+W10031,1,ana.mendez@example.com,Ana Méndez,651-333-872,2026-02-04,T-002,2,25.80,Burjassot,
+W10031,2,ana.mendez@example.com,Ana Méndez,651-333-872,2026-02-04,T-002,1,12.90,Burjassot,
+W10412,1,diaz.laura@example.com,Laura Díaz,,2026-02-04,T-001,1,7.50,Valencia,0
+W10417,1,amparomoreno98@example.com,Amparo Moreno,697 339 776,2026-02-07,E-002,6,117.00,Valencia,1
+W10417,2,amparomoreno98@example.com,Amparo Moreno,697 339 776,2026-02-07,B-004,1,24.00,Valencia,1
+W10151,1,gomez.tomas@example.com,Tomas Gomez,,2026-02-11,T-006,1,54.00,Burjassot,0
+W10136,1,prieto.david@example.org,David Prieto,,2026-02-12,B-003,6,106.80,Valencia,0
+W10136,2,prieto.david@example.org,David Prieto,,2026-02-12,T-006,1,54.00,Valencia,0
+W10168,1,amparo.puig@example.com,amparo puig,671 138 267,2026-02-12,T-001,6,45.00,Torrent,1
+W10224,1,fortega@example.org,Fernando Ortega,0034625462914,2026-02-12,T-006,1,54.00,Valencia,0
+W10397,1,lorenanunez60@example.net,Lorena Núñez,,2026-02-14,B-003,2,35.60,Valencia,1
+W10349,1,,Lucía Ramos,666 296 194,2026-02-15,B-002,2,21.00,Paterna,0
+W10027,1,marti.lucia@example.com,Lucía Martí,(+34) 699 73 76 31,2026-02-18,E-001,1,11.90,Valencia,1
+W10027,2,marti.lucia@example.com,Lucía Martí,(+34) 699 73 76 31,2026-02-18,E-002,1,19.50,Valencia,1
+W10077,1,marti.veronica@example.com,Verónica Martí,677-434-873,2026-02-20,B-002,1,10.50,Torrent,1
+W10350,1,luciaramos46@example.org,Lucia Ramos,(+34) 666 29 61 94,2026-02-22,G-002,1,14.20,Paterna,0
+W10350,2,luciaramos46@example.org,Lucia Ramos,(+34) 666 29 61 94,2026-02-22,G-002,1,14.20,Paterna,0
+W10028,1,lucia.marti@example.net,Lucía Martí,699-737-631,2026-02-23,B-002,1,10.50,Valencia,1
+W10078,1,veronicamarti64@example.com,Verónica Martí,+34 677 434 873,2026-02-26,B-002,2,21.00,Torrent,1
+W10309,1,lprieto@example.com,Laura Prieto,,2026-03-03,T-006,6,324.00,Valencia,1
+W10049,1,tgarrido@example.com,Tomás Garrido,,2026-03-04,T-001,1,7.50,Valencia,0
+W10049,2,tgarrido@example.com,Tomás Garrido,,2026-03-04,T-001,1,7.50,Valencia,0
+W10240,1,ljimenez@example.org,Lucía Jiménez,695-396-218,2026-03-05,B-001,1,6.90,Mislata,1
+W10478,1,monicacruz38@example.com,Mónica Cruz,,2026-03-07,T-001,1,7.50,Valencia,1
+W10032,1,ana.mendez@example.com,Ana Méndez,651-333-872,2026-03-08,T-001,2,15.00,Burjassot,0
+W10032,2,ana.mendez@example.com,Ana Méndez,651-333-872,2026-03-08,T-001,1,7.50,Burjassot,0
+W10032,3,ana.mendez@example.com,Ana Méndez,651-333-872,2026-03-08,T-002,1,12.90,Burjassot,0
+W10019,1,,Mónica Núñez,689638346,2026-03-09,E-003,1,42.00,Valencia,1
+W10146,1,sanz.lucia@example.org,Lucía Sanz,,2026-03-10,T-001,2,15.00,Valencia,0
+W10279,1,beatriz.iglesias@example.com,Beatriz Iglesias,665585239,2026-03-10,E-001,1,11.90,Torrent,0
+W10137,1,prieto.david@example.org,david prieto,,2026-03-18,R-002,1,13.50,Valencia,1
+W10175,1,anacruz51@example.com,Ana Cruz,,2026-03-18,B-004,1,24.00,Valencia,1
+W10241,1,ljimenez@example.org,Lucía Jiménez,695396218,2026-03-18,B-002,1,10.50,Mislata,1
+W10241,2,ljimenez@example.org,Lucía Jiménez,695396218,2026-03-18,B-002,1,10.50,Mislata,1
+W10127,1,serrano.raquel@example.org,Raquel Serrano,685 977 034,2026-03-19,G-001,6,58.80,Valencia,
+W10127,2,serrano.raquel@example.org,Raquel Serrano,685 977 034,2026-03-19,G-001,3,29.40,Valencia,
+W10479,1,monicacruz38@example.com,Mónica Cruz,,2026-03-19,T-001,3,22.50,Valencia,1
+W10225,1,fortega@example.org,Fernando Ortega,625462914,2026-03-21,R-001,1,8.90,Valencia,
+W10293,1,,Germán  Gómez ,0034684219933,2026-03-21,G-002,1,14.20,Valencia,0
+W10280,1,biglesias@example.org,Beatriz Iglesias,665585239,2026-03-22,E-001,2,23.80,Torrent,0
+W10280,2,biglesias@example.org,Beatriz Iglesias,665585239,2026-03-22,R-001,1,8.90,Torrent,0
+W10147,1,sanz.lucia@example.org,Lucía Sanz,,2026-03-23,T-002,1,12.90,Valencia,0
+W10079,1,veronicamarti64@example.com,Verónica Martí,+34 677 434 873,2026-03-24,B-003,2,35.60,Torrent,1
+W10207,1,ibanez.lorena@example.net,Lorena  Ibáñez ,645 352 181,2026-03-25,T-001,1,7.50,Valencia,0
+W10378,1,nmartinez@example.org,Nuria Martínez,671694722,2026-03-25,T-006,2,108.00,Burjassot,
+W10432,1,medina.sergio@example.org,Sergio Medina,604310385,2026-03-25,T-006,6,324.00,Valencia,1
+W10148,1,sanz.lucia@example.org,LUCIA SANZ,,2026-03-26,T-005,2,57.00,Valencia,0
+W10310,1,lprieto@example.com,Laura Prieto,,2026-03-28,T-005,3,85.50,Valencia,1
+W10310,2,lprieto@example.com,Laura Prieto,,2026-03-28,T-006,1,54.00,Valencia,1
+W10310,3,lprieto@example.com,Laura Prieto,,2026-03-28,T-005,1,28.50,Valencia,1
+W10345,1,mcastillo@example.net,Marta Castillo,+34 621 850 163,2026-03-28,T-002,1,12.90,Valencia,0
+W10128,1,raquelserrano93@example.org,Raquel Serrano,685 977 034,2026-03-29,G-002,2,28.40,Valencia,1
+W10128,2,raquelserrano93@example.org,Raquel Serrano,685 977 034,2026-03-29,G-002,1,14.20,Valencia,1
+W10330,1,castillo.antonio@example.org,Antonio Castillo,(+34) 653 69 37 85,2026-03-29,R-001,3,26.70,Valencia,0
+W10330,2,castillo.antonio@example.org,Antonio Castillo,(+34) 653 69 37 85,2026-03-29,R-002,2,27.00,Valencia,0
+W10330,3,castillo.antonio@example.org,Antonio Castillo,(+34) 653 69 37 85,2026-03-29,B-001,3,20.70,Valencia,0
+W10149,1,sanz.lucia@example.org,Lucía Sanz,,2026-03-31,T-003,1,16.50,Valencia,
+W10209,1,higlesias@example.com,Héctor Iglesias,643 292 127,2026-04-01,E-001,6,71.40,Valencia,0
+W10351,1,,Lucía Ramos,666 296 194,2026-04-01,G-001,1,9.80,Paterna,0
+W10311,1,lprieto@example.com,Laura Prieto,,2026-04-02,T-005,2,57.00,Valencia,1
+W10265,1,hector.castro@example.org,Héctor Castro,685289226,2026-04-03,E-002,2,39.00,Burjassot,0
+W10338,1,antonio.montesinos@example.com,Antonio Montesinos,,2026-04-03,R-002,1,13.50,Valencia,1
+W10338,2,antonio.montesinos@example.com,Antonio Montesinos,,2026-04-03,R-001,6,53.40,Valencia,1
+W10338,3,antonio.montesinos@example.com,Antonio Montesinos,,2026-04-03,E-002,1,19.50,Valencia,1
+W10237,1,sofia.gomez@example.com,Sofía Gómez,,2026-04-05,T-006,2,108.00,Valencia,0
+W10318,1,ccruz@example.com,Clara Cruz,643959953,2026-04-05,T-002,1,12.90,Valencia,1
+W10318,2,ccruz@example.com,Clara Cruz,643959953,2026-04-05,T-001,6,45.00,Valencia,1
+W10387,1,munoz.oscar@example.org,Óscar Muñoz,+34 689 448 463,2026-04-05,R-002,1,13.50,Burjassot,1
+W10050,1, TGARRIDO@EXAMPLE.COM,Tomás Garrido,,2026-04-06,R-001,6,53.40,Valencia,
+W10050,2, TGARRIDO@EXAMPLE.COM,Tomás Garrido,,2026-04-06,T-002,1,12.90,Valencia,
+W10425,1,hlopez@example.net,Héctor López,650 850 165,2026-04-07,T-001,1,7.50,Valencia,
+W10226,1,fortega@example.org,Fernando Ortega,625462914,2026-04-11,T-006,1,54.00,Valencia,0
+W10226,2,fortega@example.org,Fernando Ortega,625462914,2026-04-11,B-004,1,24.00,Valencia,0
+W10454,1,mariahernandez16@example.org,María Hernández,+34 630 147 195,2026-04-11,T-003,6,99.00,Valencia,
+W10239,1, torres.jose@example.com ,José Torres,,2026-04-12,E-002,1,19.50,Valencia,
+W10056,1,silvia.llorens@example.net,silvia llorens,,2026-04-13,R-001,1,8.90,Godella,
+W10333,1,raquelmarquez22@example.com,Raquel Márquez,+34 687 280 801,2026-04-13,G-001,2,19.60,Mislata,1
+W10333,2,raquelmarquez22@example.com,Raquel Márquez,+34 687 280 801,2026-04-13,G-001,1,9.80,Mislata,1
+W10177,1,lferrer@example.com,Laura Ferrer,629-042-284,2026-04-15,T-005,2,57.00,Xirivella,0
+W10029,1,lucia.marti@example.net,Lucía  Martí ,699 737 631,2026-04-17,B-002,1,10.50,Valencia,1
+W10029,2,lucia.marti@example.net,Lucía  Martí ,699 737 631,2026-04-17,T-002,2,25.80,Valencia,1
+W10150,1,sanz.lucia@example.org,Lucía Sanz,,2026-04-17,T-003,2,33.00,Valencia,0
+W10150,2,sanz.lucia@example.org,Lucía Sanz,,2026-04-17,T-002,1,12.90,Valencia,0
+W10150,3,sanz.lucia@example.org,Lucía Sanz,,2026-04-17,T-004,1,22.00,Valencia,0
+W10220,1,marti.tomas@example.net,Tomás Martí,607151820,2026-04-17,T-005,1,28.50,Valencia,0
+W10220,2,marti.tomas@example.net,Tomás Martí,607151820,2026-04-17,T-005,3,85.50,Valencia,0
+W10331,1,castillo.antonio@example.com,Antonio Castillo,+34 653 693 785,2026-04-17,R-001,2,17.80,Valencia,
+W10152,1,gomez.tomas@example.com,Tomás Gómez,,2026-04-18,E-002,1,19.50,Burjassot,0
+W10294,1,mendez.carmen@example.com,Carmen Méndez,,2026-04-18,T-001,1,7.50,Alboraya,1
+W10294,2,mendez.carmen@example.com,Carmen Méndez,,2026-04-18,T-002,1,12.90,Alboraya,1
+W10294,3,mendez.carmen@example.com,Carmen Méndez,,2026-04-18,T-002,1,12.90,Alboraya,1
+W10445,1,oscar.ortega@example.com,Óscar Ortega,,2026-04-21,T-002,2,25.80,Valencia,1
+W10174,1,oscar.mendez@example.org,Óscar Méndez,,2026-04-23,T-006,2,108.00,Godella,
+W10174,2,oscar.mendez@example.org,Óscar Méndez,,2026-04-23,T-005,1,28.50,Godella,
+W10208,1,ibanez.lorena@example.net,Lorena Ibáñez,645 352 181,2026-04-25,T-004,1,22.00,Valencia,1
+W10457,1,joaquin.sanz@example.org,Joaquín Sanz,690429025,2026-04-25,T-001,2,15.00,Xirivella,0
+W10457,2,joaquin.sanz@example.org,Joaquín Sanz,690429025,2026-04-25,T-001,1,7.50,Xirivella,0
+W10292,1,lorenagallego93@example.org,Lorena Gallego,686 652 404,2026-04-26,T-001,1,7.50,Mislata,
+W10469,1,jesus.jimenez@example.com,Jesús Jiménez,(+34) 616 47 94 73,2026-04-26,B-001,2,13.80,Alboraya,0
+W10469,2,jesus.jimenez@example.com,Jesús Jiménez,(+34) 616 47 94 73,2026-04-26,T-005,1,28.50,Alboraya,0
+W10016,1,martinprieto93@example.net,Martín Prieto,,2026-04-27,T-001,2,15.00,Valencia,1
+W10016,2,martinprieto93@example.net,Martín Prieto,,2026-04-27,T-001,1,7.50,Valencia,1
+W10016,3,martinprieto93@example.net,Martín Prieto,,2026-04-27,T-001,1,7.50,Valencia,1
+W10346,1,mcastillo@example.net,Marta Castillo,+34 621 850 163,2026-04-27,B-003,2,35.60,Valencia,0
+W10346,2,mcastillo@example.net,Marta Castillo,+34 621 850 163,2026-04-27,E-001,3,35.70,Valencia,0
+W10399,1,mcano@example.org,Martin Cano,,2026-04-27,T-001,2,15.00,Alboraya,1
+W10130,1,rruiz@example.net,Ramón Ruiz,0034680861317,2026-04-30,T-002,1,12.90,Valencia,1
+W10130,2,rruiz@example.net,Ramón Ruiz,0034680861317,2026-04-30,T-001,1,7.50,Valencia,1
+W10030,1,lucia.marti@example.net,Lucia Marti,699-737-631,2026-05-01,B-001,6,41.40,Valencia,0
+W10319,1,ccruz@example.com,Clara Cruz,(+34) 643 95 99 53,2026-05-01,T-001,1,7.50,Valencia,1
+W10301,1, VICENTEMOLINA52@EXAMPLE.NET,Vicente Molina,645933272,2026-05-03,T-002,3,38.70,Valencia,1
+W10101,1,sofia.romero@example.com,Sofía Romero,,2026-05-06,B-002,1,10.50,Valencia,0
+W10020,1,,Mónica Núñez,689 638 346,2026-05-08,R-002,2,27.00,Valencia,1
+W10131,1,rruiz@example.net,Ramón Ruiz,680861317,2026-05-08,T-001,1,7.50,Valencia,1
+W10131,2,rruiz@example.net,Ramón Ruiz,680861317,2026-05-08,T-005,3,85.50,Valencia,1
+W10326,1,hruiz@example.com,Héctor Ruiz,630-469-901,2026-05-08,T-002,2,25.80,Paterna,
+W10282,1,Delgado.rocio@example.com,Rocío Delgado,,2026-05-10,R-001,6,53.40,Alboraya,0
+W10439,1,msanz@example.org,Mónica Sanz,+34 650 939 834,2026-05-12,T-006,2,108.00,Valencia,1
+W10439,2,msanz@example.org,Mónica Sanz,+34 650 939 834,2026-05-12,B-001,2,13.80,Valencia,1
+W10111,1,leon.clara@example.org,Clara León,677-190-659,2026-05-14,G-001,1,9.80,Xirivella,1
+W10332,1,castillo.antonio@example.com,Antonio Castillo,(+34) 653 69 37 85,2026-05-14,T-001,1,7.50,Valencia,0
+W10451,1, JOAQUINLOZANO68@EXAMPLE.COM,Joaquín Lozano,,2026-05-15,T-001,2,15.00,Valencia,
+W10336,1,medina.inigo@example.org,Íñigo Medina,,2026-05-17,E-001,2,23.80,Valencia,1
+W10261,1,pilar.lopez@example.net,Pilar López,656-543-102,2026-05-20,R-002,1,13.50,Valencia,1
+W10266,1,hector.castro@example.org,Héctor Castro,685 289 226,2026-05-20,E-001,1,11.90,Burjassot,0
+W10266,2,hector.castro@example.org,Héctor Castro,685 289 226,2026-05-20,E-001,1,11.90,Burjassot,0
+W10355,1,begona.iglesias@example.com,Begoña Iglesias,688629127,2026-05-20,T-001,6,45.00,Valencia,
+W10285,1,torres.irene@example.com,Irene Torres,,2026-05-21,B-002,2,21.00,Xirivella,0
+W10285,2,torres.irene@example.com,Irene Torres,,2026-05-21,B-004,6,144.00,Xirivella,0
+W10033,1,ana.mendez@example.com,ana méndez,651-333-872,2026-05-23,T-002,2,25.80,Burjassot,0
+W10281,1, BIGLESIAS@EXAMPLE.ORG,Beatriz Iglesias,665585239,2026-05-23,B-001,6,41.40,Torrent,
+W10281,2, BIGLESIAS@EXAMPLE.ORG,Beatriz Iglesias,665585239,2026-05-23,R-001,1,8.90,Torrent,
+W10281,3, BIGLESIAS@EXAMPLE.ORG,Beatriz Iglesias,665585239,2026-05-23,T-001,1,7.50,Torrent,
+W10228,1,ramon.ortega@example.net,Ramón Ortega,,2026-05-26,B-001,1,6.90,Valencia,0
+W10475,1,iboix@example.com,Iván Boix,,2026-05-26,R-002,6,81.00,Paterna,0
+W10034,1,ana.mendez@example.com,Ana Méndez,651333872,2026-05-28,T-002,1,12.90,Burjassot,0
+W10034,2,ana.mendez@example.com,Ana Méndez,651333872,2026-05-28,T-002,1,12.90,Burjassot,0
+W10034,3,ana.mendez@example.com,Ana Méndez,651333872,2026-05-28,T-002,1,12.90,Burjassot,0
+W10434,1,santos.cristina@example.org,Cristina Santos,+34 624 243 754,2026-05-28,R-002,1,13.50,Valencia,1
+W10434,2,santos.cristina@example.org,Cristina Santos,+34 624 243 754,2026-05-28,T-005,1,28.50,Valencia,1
+W10051,1,tgarrido@example.com,Tomás Garrido,,2026-05-29,T-001,1,7.50,Valencia,0
+W10138,1,prieto.david@example.org,David Prieto,,2026-05-29,B-002,1,10.50,Valencia,1
+W10302,1,vicentemolina52@example.net,Vicente Molina,+34 645 933 272,2026-05-29,G-002,3,42.60,Valencia,1
+W10488,1,andres.pena@example.org,ANDRES PENA,652 017 774,2026-05-29,R-001,1,8.90,Mislata,1
+W10252,1,munoz.sofia@example.net,Sofía Muñoz,603 450 541,2026-05-30,E-003,1,42.00,Valencia,1
+W10227,1,fortega@example.org,Fernando Ortega,625 462 914,2026-05-31,T-005,1,28.50,Valencia,0
+W10256,1,gil.noelia@example.com,Noelia Gil,,2026-05-31,T-002,1,12.90,Valencia,1
+W10438,1,albertopena95@example.net,Alberto Peña,,2026-05-31,G-002,1,14.20,Valencia,1
+W10438,2,albertopena95@example.net,Alberto Peña,,2026-05-31,G-002,1,14.20,Valencia,1
+W10139,1,prieto.david@example.org,David  Prieto ,,2026-06-02,B-001,1,6.90,Valencia,1
+W10139,2,prieto.david@example.org,David  Prieto ,,2026-06-02,B-003,3,53.40,Valencia,1
+W10139,3,prieto.david@example.org,David  Prieto ,,2026-06-02,B-003,3,53.40,Valencia,1
+W10323,1,calvo.ines@example.com,Inés Calvo,,2026-06-02,T-002,1,12.90,Burjassot,
+W10323,1,calvo.ines@example.com,Inés Calvo,,2026-06-02,T-002,1,12.90,Burjassot,
+W10376,1,monica.serrano@example.com,mónica serrano,,2026-06-02,T-002,2,25.80,Mislata,0
+W10197,1, monica.serrano@example.net ,Mónica Serrano,+34 676 797 643,2026-06-04,B-003,1,17.80,Xirivella,1
+W10197,2, monica.serrano@example.net ,Mónica Serrano,+34 676 797 643,2026-06-04,B-003,3,53.40,Xirivella,1
+W10197,3, monica.serrano@example.net ,Mónica Serrano,+34 676 797 643,2026-06-04,B-003,1,17.80,Xirivella,1
+W10198,1,monica.serrano@example.net,Mónica Serrano,676-797-643,2026-06-05,B-004,1,24.00,Xirivella,1
+W10132,1,rruiz@example.net,Ramón Ruiz,680-861-317,2026-06-07,T-004,2,44.00,Valencia,0
+W10132,2,rruiz@example.net,Ramón Ruiz,680-861-317,2026-06-07,T-001,6,45.00,Valencia,0
+W10191,1,adrian.serrano@example.com,Adrián Serrano,615 280 988,2026-06-09,T-001,6,45.00,Valencia,
+W10083,1,begonamartinez7@example.org,Begoña Martínez,675564641,2026-06-10,B-002,1,10.50,Valencia,1
+W10133,1,rruiz@example.net,Ramón Ruiz,680 861 317,2026-06-10,T-001,1,7.50,Valencia,1
+W10134,1,rruiz@example.net,Ramón Ruiz,680861317,2026-06-13,T-006,1,54.00,Valencia,1
+W10134,1,rruiz@example.net,Ramón Ruiz,680861317,2026-06-13,T-006,1,54.00,Valencia,1
+W10134,2,rruiz@example.net,Ramón Ruiz,680861317,2026-06-13,T-001,1,7.50,Valencia,1
+W10134,3,rruiz@example.net,Ramón Ruiz,680861317,2026-06-13,T-001,1,7.50,Valencia,1
+W10084,1,begonamartinez7@example.org,Begoña Martínez,675 564 641,2026-06-14,B-002,1,10.50,Valencia,1
+W10135,1,rruiz@example.net,Ramón Ruiz,680861317,2026-06-15,B-001,1,6.90,Valencia,1
+W10299,1,ivan.mendez@example.org,Iván Méndez,674549904,2026-06-15,T-002,2,25.80,Valencia,1
+W10299,2,ivan.mendez@example.org,Iván Méndez,674549904,2026-06-15,T-001,6,45.00,Valencia,1
+W10142,1,tboix@example.com,Tomás Boix,604 499 727,2026-06-18,E-001,2,23.80,Valencia,
+W10142,2,tboix@example.com,Tomás Boix,604 499 727,2026-06-18,G-002,3,42.60,Valencia,
+W10357,1,lozano.inigo@example.net,Íñigo Lozano,668650863,2026-06-18,E-002,1,19.50,Valencia,0
+W10357,2,lozano.inigo@example.net,Íñigo Lozano,668650863,2026-06-18,E-003,3,126.00,Valencia,0
+W10472,1,alvaromarquez52@example.org,Álvaro Márquez,,2026-06-19,B-001,1,6.90,Xirivella,0
+W10472,2,alvaromarquez52@example.org,Álvaro Márquez,,2026-06-19,B-004,1,24.00,Xirivella,0
+W10472,3,alvaromarquez52@example.org,Álvaro Márquez,,2026-06-19,B-004,1,24.00,Xirivella,0
+W10080,1,alvaro.rubio@example.com,Álvaro Rubio,0034662316658,2026-06-21,T-002,1,12.90,Valencia,1
+W10080,2,alvaro.rubio@example.com,Álvaro Rubio,0034662316658,2026-06-21,R-001,1,8.90,Valencia,1
+W10452,1,ramonmarin49@example.net,Ramón Marín,0034649478730,2026-06-22,T-002,1,12.90,Xirivella,0
+W10452,2,ramonmarin49@example.net,Ramón Marín,0034649478730,2026-06-22,B-002,1,10.50,Xirivella,0
+W10382,1,hectormarquez50@example.com,Héctor Márquez,628200557,2026-06-23,T-002,1,12.90,Valencia,0
+W10153,1,gomez.tomas@example.com,Tomás Gómez,,2026-06-24,E-001,1,11.90,Burjassot,0
+W10347,1,mcastillo@example.net,Marta Castillo,621850163,2026-06-27,B-003,1,17.80,Valencia,
+W10347,2,mcastillo@example.net,Marta Castillo,621850163,2026-06-27,B-003,2,35.60,Valencia,
+W10403,1,nuria.boix@example.net,Nuria Boix,,2026-06-27,T-005,6,171.00,Burjassot,0
+W10403,2,nuria.boix@example.net,Nuria Boix,,2026-06-27,R-002,2,27.00,Burjassot,0
+W10052,1,tgarrido@example.com,Tomás Garrido,,2026-06-28,B-002,3,31.50,Valencia,
+W10154,1,gomez.tomas@example.com,TOMAS GOMEZ,,2026-06-28,G-003,2,96.00,Burjassot,
+W10154,2,gomez.tomas@example.com,TOMAS GOMEZ,,2026-06-28,T-005,1,28.50,Burjassot,
+W10267,1,,Héctor Castro,685-289-226,2026-06-29,E-002,2,39.00,Burjassot,0
+W10356,1,begona.iglesias@example.com,Begoña Iglesias,688629127,2026-06-29,T-003,2,33.00,Valencia,
+W10085,1,begonamartinez7@example.org,Begoña Martínez,+34 675 564 641,2026-06-30,B-002,2,21.00,Valencia,1
+W10201,1,iglesias.veronica@example.net,Verónica Iglesias,,2026-06-30,T-001,1,7.50,Valencia,0
+W10112,1,leon.clara@example.org,Clara León,677190659,2026-07-01,G-002,3,42.60,Xirivella,1
+W10389,1,moreno.lucia@example.com,Lucía Moreno,621442703,2026-07-03,T-002,3,38.70,Valencia,0
+W10389,2,moreno.lucia@example.com,Lucía Moreno,621442703,2026-07-03,T-005,2,57.00,Valencia,0
+W10389,3,moreno.lucia@example.com,Lucía Moreno,621442703,2026-07-03,T-004,2,44.00,Valencia,0
+W10108,1,david.cortes@example.com,David Cortés,+34 649 649 909,2026-07-05,B-001,1,6.90,Burjassot,1
+W10113,1,leon.clara@example.org,Clara León,+34 677 190 659,2026-07-05,T-001,1,7.50,Xirivella,1
+W10113,2,leon.clara@example.org,Clara León,+34 677 190 659,2026-07-05,G-001,6,58.80,Xirivella,1
+W10414,1,egil@example.org,Elena Gil,677 181 298,2026-07-07,T-001,6,45.00,Torrent,0
+W10414,2,egil@example.org,Elena Gil,677 181 298,2026-07-07,B-002,2,21.00,Torrent,0
+W10476,1,Castillo.marta@example.com,Marta Castillo,676263934,2026-07-08,T-005,1,28.50,Valencia,0
+W10114,1, leon.clara@example.org ,Clara  León ,+34 677 190 659,2026-07-09,G-002,1,14.20,Xirivella,1
+W10489,1,andres.pena@example.org,ANDRES PENA,+34 652 017 774,2026-07-09,R-002,2,27.00,Mislata,1
+W10470,1,ramoncastro61@example.com,Ramón Castro,671-678-112,2026-07-10,B-002,2,21.00,Valencia,
+W10470,2,ramoncastro61@example.com,Ramón Castro,671-678-112,2026-07-10,G-002,1,14.20,Valencia,
+W10473,1,juan.garcia@example,Clara Vidal,634 591 123,2026-07-11,R-002,1,13.50,Godella,1
+W10242,1,ljimenez@example.org,Lucía Jiménez,(+34) 695 39 62 18,2026-07-12,T-002,2,25.80,Mislata,1
+W10303,1,vicentemolina52@example.net,Vicente  Molina ,(+34) 645 93 32 72,2026-07-13,E-001,3,35.70,Valencia,1
+W10129,1,raquelserrano93@example.org,Raquel Serrano,685-977-034,2026-07-14,B-001,1,6.90,Valencia,1
+W10129,2,raquelserrano93@example.org,Raquel Serrano,685-977-034,2026-07-14,G-001,1,9.80,Valencia,1
+W10129,2,raquelserrano93@example.org,Raquel Serrano,685-977-034,2026-07-14,G-001,1,9.80,Valencia,1
+W10086,1,begonamartinez7@example.org,Begoña Martínez,675564641,2026-07-18,B-001,6,41.40,Valencia,1
+W10086,2,begonamartinez7@example.org,Begoña Martínez,675564641,2026-07-18,B-001,1,6.90,Valencia,1
+W10086,3,begonamartinez7@example.org,Begoña Martínez,675564641,2026-07-18,B-001,6,41.40,Valencia,1
+W10258,1,lmendez@example.net,Lucía Méndez,,2026-07-19,G-002,6,85.20,Paterna,0
+W10243,1,ljimenez@example.org,Lucía Jiménez,695396218,2026-07-20,B-002,2,21.00,Mislata,1
+W10155,1,manuel.navarro@example.net,Manuel Navarro,,2026-07-21,B-004,2,48.00,Alboraya,1
+W10155,2,manuel.navarro@example.net,Manuel Navarro,,2026-07-21,T-005,3,85.50,Alboraya,1
+W10155,3,manuel.navarro@example.net,Manuel Navarro,,2026-07-21,T-006,2,108.00,Alboraya,1
+W10229,1,martin.nunez@example.net,Martín Núñez,692 962 229,2026-07-21,T-002,2,25.80,Valencia,1
+W10082,1,nunez.paula@example.net,PAULA NUNEZ,672980699,2026-07-23,B-004,1,24.00,Valencia,
+W10082,2,nunez.paula@example.net,PAULA NUNEZ,672980699,2026-07-23,T-002,2,25.80,Valencia,
+W10082,3,nunez.paula@example.net,PAULA NUNEZ,672980699,2026-07-23,B-001,1,6.90,Valencia,
+W10288,1,cristina.hernandez@example.net,Cristina Hernández,638-578-652,2026-07-23,B-001,1,6.90,Burjassot,0
+W10474,1,gallego.hector@example.org,Hector Gallego,,2026-07-26,E-001,2,23.80,Valencia,
+W10271,1,raquelprieto64@example.net,Raquel Prieto,,2026-07-27,R-001,2,17.80,Valencia,0
+W10490,1,pilar.alvarez@example.com,Amparo  Álvarez ,,2026-07-28,E-003,1,42.00,Torrent,1
+W10205,1,martinez.adrian@example.net,Adrián Martínez,,2026-07-29,B-004,1,24.00,Torrent,
+W10377,1,monica.serrano@example.com,mónica serrano,,2026-07-30,B-002,1,10.50,Mislata,0
+W10091,1,lucia.santos@example.net,Lucía Santos,,2026-08-01,T-004,2,44.00,Valencia,
+W10453,1,,Ramón Marín,649478730,2026-08-01,E-002,3,58.50,Xirivella,1
+W10206,1,martinez.adrian@example.net,Adrián Martínez,,2026-08-03,G-003,1,48.00,Torrent,0
+W10206,2,martinez.adrian@example.net,Adrián Martínez,,2026-08-03,G-002,6,85.20,Torrent,0
+W10467,1,gsanz@example.org,Germán Sanz,,2026-08-04,R-001,6,53.40,Valencia,
+W10290,1,jesusibanez93@example.net,Jesús Ibáñez,634843443,2026-08-05,T-002,6,77.40,Godella,0
+W10035,1,ana.mendez@example.com,Ana Méndez,651333872,2026-08-06,E-001,6,71.40,Burjassot,0
+W10244,1,ljimenez@example.org,Lucía Jiménez,+34 695 396 218,2026-08-08,B-001,2,13.80,Mislata,1
+W10244,2,ljimenez@example.org,Lucía Jiménez,+34 695 396 218,2026-08-08,B-002,1,10.50,Mislata,1
+W10244,3,ljimenez@example.org,Lucía Jiménez,+34 695 396 218,2026-08-08,B-001,1,6.90,Mislata,1
+W10393,1,martacano62@example.com,Marta Cano,613650249,2026-08-12,R-001,1,8.90,Valencia,1
+W10156,1,manuel.navarro@example.net,Manuel Navarro,,2026-08-15,T-002,3,38.70,Alboraya,0
+W10068,1,idelgado@example.net,Inés Delgado,,2026-08-16,B-001,2,13.80,Valencia,0
+W10072,1,martinez.manuel@example.org,Manuel  Martínez ,,2026-08-17,T-005,6,171.00,Valencia,0
+W10072,2,martinez.manuel@example.org,Manuel  Martínez ,,2026-08-17,T-006,1,54.00,Valencia,0
+W10015,1,veronica.sanchez@example.org,Verónica Sánchez,678480184,2026-08-24,E-001,1,11.90,Valencia,
+W10015,2,veronica.sanchez@example.org,Verónica Sánchez,678480184,2026-08-24,T-001,1,7.50,Valencia,
+W10087,1,begonamartinez7@example.org,begoña martínez,+34 675 564 641,2026-08-24,B-001,3,20.70,Valencia,1
+W10087,2,begonamartinez7@example.org,begoña martínez,+34 675 564 641,2026-08-24,B-002,2,21.00,Valencia,1
+W10270,1,avazquez@example.com,Amparo Vázquez,,2026-08-26,T-005,2,57.00,Godella,0
+W10430,1,nuriamarti48@example.org,Nuria Martí,+34 681 788 479,2026-08-27,B-001,2,13.80,Valencia,1
+W10211,1,jesusmarquez73@example.net,Jesús Márquez,671774490,2026-09-01,R-001,1,8.90,Xirivella,0
+W10159,1,martinsoler80@example.net,Martín Soler,,2026-09-02,R-001,2,17.80,Valencia,0
+W10257,1,gil.noelia@example.com,Noelia Gil,,2026-09-02,T-002,2,25.80,Valencia,1
+W10459,1,noeliaserrano88@example.com,Noelia Serrano,652 028 457,2026-09-02,E-003,2,84.00,Valencia,1
+W10140,1,prieto.david@example.org  ,David Prieto,,2026-09-03,B-002,2,21.00,Valencia,1
+W10263,1,germanrubio86@example.net,Germán Rubio,684422583,2026-09-04,T-005,2,57.00,Valencia,0
+W10339,1,antonio.montesinos@example.com,ANTONIO MONTESINOS,,2026-09-04,R-002,3,40.50,Valencia,0
+W10088,1,begonamartinez7@example.org,Begona Martinez,675564641,2026-09-05,B-001,1,6.90,Valencia,1
+W10398,1,lorenanunez60@example.net,Lorena Núñez,,2026-09-08,B-002,1,10.50,Valencia,1
+W10164,1,davidmarin82@example.com,David Marín,,2026-09-09,R-002,1,13.50,Valencia,
+W10164,2,davidmarin82@example.com,David Marín,,2026-09-09,R-001,2,17.80,Valencia,
+W10383,1,jcliment@example.net,Jesús Climent,,2026-09-09,G-002,1,14.20,Godella,1
+W10383,2,jcliment@example.net,Jesús Climent,,2026-09-09,B-001,2,13.80,Godella,1
+W10199,1,-,Mónica Serrano,0034676797643,2026-09-11,B-004,2,48.00,Xirivella,1
+W10433,1,medina.sergio@example.org,Sergio Medina,604 310 385,2026-09-12,T-005,2,57.00,Valencia,1
+W10431,1,osoler@example.org,Óscar Soler,,2026-09-13,E-002,1,19.50,Valencia,0
+W10066,1, TORRES.JOAQUIN@EXAMPLE.NET,Joaquín Torres,,2026-09-14,T-002,1,12.90,Valencia,0
+W10308,1,nsanchez@example.net,Noelia Sánchez,,2026-09-15,G-001,1,9.80,Valencia,1
+W10329,1,ramonserrano34@example.net,Ramón Serrano,,2026-09-15,T-001,6,45.00,Valencia,0
+W10230,1,martin.nunez@example.net,Martín Núñez,692962229,2026-09-17,B-001,1,6.90,Valencia,1
+W10353,1,ana.ruiz@example.com,Ana Ruiz,681-995-604,2026-09-18,T-001,3,22.50,Valencia,
+W10089,1,irene.martinez@example.com,IRENE MARTINEZ,,2026-09-19,T-006,1,54.00,Godella,0
+W10102,1,sofia.romero@example.com,Sofía Romero,,2026-09-19,T-002,3,38.70,Valencia,1
+W10158,1,beatrizpastor38@example.com,Beatriz Pastor,,2026-09-23,T-002,1,12.90,Mislata,1
+W10017,1,veronicadiaz77@example.org,Verónica Díaz,654303911,2026-09-25,G-002,2,28.40,Godella,0
+W10017,2,veronicadiaz77@example.org,Verónica Díaz,654303911,2026-09-25,T-006,2,108.00,Godella,0
+W10036,1, ana.mendez@example.com ,ana méndez,651-333-872,2026-09-25,T-002,1,12.90,Burjassot,
+W10268,1,hector.castro@example.org  ,Héctor Castro,685-289-226,2026-09-25,E-001,1,11.90,Burjassot,0
+W10268,2,hector.castro@example.org  ,Héctor Castro,685-289-226,2026-09-25,E-002,3,58.50,Burjassot,0
+W10348,1,sin email,Marta Castillo,+34 621 850 163,2026-09-25,B-004,6,144.00,Valencia,0
+W10348,2,sin email,Marta Castillo,+34 621 850 163,2026-09-25,G-002,1,14.20,Valencia,0
+W10321,1,victor.boix@example.net,Víctor Boix,,2026-09-26,T-006,2,108.00,Valencia,
+W10446,1,oscar.ortega@example.com,Óscar Ortega,,2026-09-26,T-002,2,25.80,Valencia,1
+W10446,1,oscar.ortega@example.com,Óscar Ortega,,2026-09-26,T-002,2,25.80,Valencia,1
+W10002,1,clara.torres@example.net,Clara Torres,695931034,2026-09-28,R-001,1,8.90,Valencia,0
+W10002,2,clara.torres@example.net,Clara Torres,695931034,2026-09-28,R-002,3,40.50,Valencia,0
+W10115,1,raquel.martinez@example.net,Raquel Martínez,,2026-09-29,T-003,6,99.00,Valencia,0
+W10037,1, ana.mendez@example.com ,Ana Méndez,0034651333872,2026-10-01,T-001,2,15.00,Burjassot,0
+W10157,1,jtorres@example.com,JESUS TORRES,+34 659 464 743,2026-10-02,E-003,6,252.00,Valencia,1
+W10093,1,cpuig@example.org,Cristina Puig,684987769,2026-10-03,T-005,1,28.50,Mislata,0
+W10093,2,cpuig@example.org,Cristina Puig,684987769,2026-10-03,T-005,1,28.50,Mislata,0
+W10251,1,monicamendez6@example.net,Mónica Méndez,627-722-170,2026-10-03,E-002,1,19.50,Valencia,1
+W10251,2,monicamendez6@example.net,Mónica Méndez,627-722-170,2026-10-03,T-006,3,162.00,Valencia,1
+W10264,1,davidmunoz74@example.org,David Muñoz,,2026-10-03,T-001,1,7.50,Valencia,1
+W10054,1,veronica.montesinos@example.net,Verónica Montesinos,642513542,2026-10-05,T-004,1,22.00,Valencia,0
+W10054,2,veronica.montesinos@example.net,Verónica Montesinos,642513542,2026-10-05,G-003,2,96.00,Valencia,0
+W10212,1,jesus.marquez@example.org,Jesús Márquez,671774490,2026-10-05,R-002,1,13.50,Xirivella,0
+W10306,1,laura.iglesias@example.org,Laura Iglesias,603 910 651,2026-10-05,B-001,1,6.90,Burjassot,1
+W10463,1,,laura puig,613 223 423,2026-10-05,B-004,1,24.00,Torrent,0
+W10463,2,,laura puig,613 223 423,2026-10-05,E-003,2,84.00,Torrent,0
+W10304,1,jleon@example.com,Jesús León,,2026-10-08,T-003,1,16.50,Valencia,1
+W10304,2,jleon@example.com,Jesús León,,2026-10-08,G-001,2,19.60,Valencia,1
+W10435,1, MPASTOR@EXAMPLE.NET,Martín Pastor,+34 622 223 105,2026-10-08,T-002,1,12.90,Valencia,0
+W10213,1,,Jesús Márquez,671774490,2026-10-09,R-002,1,13.50,Xirivella,
+W10462,1,cristina.ramos@example.org,Cristina Ramos,611207545,2026-10-09,T-001,6,45.00,Valencia,1
+W10081,1,jesus.castro@example.net,jesús castro,605466889,2026-10-11,T-002,3,38.70,Valencia,
+W10081,2,jesus.castro@example.net,jesús castro,605466889,2026-10-11,T-002,2,25.80,Valencia,
+W10273,1,marin.andres@example.net,Andrés Marín,625953278,2026-10-11,T-002,2,25.80,Valencia,1
+W10065,1,victor.puig@example.org,Víctor Puig,686850142,2026-10-14,T-001,6,45.00,Valencia,1
+W10065,2,victor.puig@example.org,Víctor Puig,686850142,2026-10-14,T-004,1,22.00,Valencia,1
+W10436,1,pilarruiz5@example.org,Pilar Ruiz,678 284 106,2026-10-14,T-002,1,12.90,Torrent,0
+W10238,1, beatrizgomez92@example.com ,beatriz gómez,647277901,2026-10-15,T-002,2,25.80,Valencia,1
+W10238,2, beatrizgomez92@example.com ,beatriz gómez,647277901,2026-10-15,T-002,6,77.40,Valencia,1
+W10491,1,andresgallego47@example.org,Sofía Gallego,,2026-10-17,T-004,3,66.00,Torrent,0
+W10491,1,andresgallego47@example.org,Sofía Gallego,,2026-10-17,T-004,3,66.00,Torrent,0
+W10099,1,rromero@example.com,Raquel Romero,674989413,2026-10-19,R-002,3,40.50,Valencia,
+W10295,1,vgil@example.net,Verónica Gil,,2026-10-19,T-001,1,7.50,Valencia,
+W10178,1,franciscojimenez76@example.com,Francisco Jiménez,602681177,2026-10-20,T-002,2,25.80,Valencia,
+W10390,1,javierhernandez64@example.org,Javier  Hernández ,,2026-10-20,B-002,1,10.50,Valencia,1
+W10390,2,javierhernandez64@example.org,Javier  Hernández ,,2026-10-20,T-001,2,15.00,Valencia,1
+W10390,3,javierhernandez64@example.org,Javier  Hernández ,,2026-10-20,B-001,1,6.90,Valencia,1
+W10064,1,fboix@example.org,Francisco Boix,616-073-375,2026-10-21,E-003,1,42.00,Burjassot,1
+W10143,1,tboix@example.com,TOMAS BOIX,+34 604 499 727,2026-10-22,E-002,1,19.50,Valencia,0
+W10109,1,tmartin@example.net,Tomás Martín,606797403,2026-10-23,B-002,1,10.50,Valencia,
+W10262,1,medina.alberto@example.com,ALBERTO MEDINA,,2026-10-23,E-002,3,58.50,Paterna,
+W10396,1,nunez.laura@example.net,Laura Núñez,+34 624 077 848,2026-10-23,T-002,3,38.70,Valencia,0
+W10163,1,tcliment@example.net  ,Tomás Climent,,2026-10-25,E-003,2,84.00,Valencia,1
+W10090,1,pilar.alvarez@example.com,pilar álvarez,,2026-10-26,R-002,6,81.00,Torrent,1
+W10090,2,pilar.alvarez@example.com,pilar álvarez,,2026-10-26,R-001,3,26.70,Torrent,1
+W10090,3,pilar.alvarez@example.com,pilar álvarez,,2026-10-26,R-002,3,40.50,Torrent,1
+W10337,1,ramonsanz56@example.net,Ramon Sanz,,2026-10-26,B-001,2,13.80,Valencia,1
+W10055,1,veronica.montesinos@example.net,VERONICA MONTESINOS,+34 642 513 542,2026-10-27,R-002,3,40.50,Valencia,
+W10284,1,tomasllorens63@example.org,Tomás Llorens,,2026-10-27,B-004,1,24.00,Valencia,1
+W10284,1,tomasllorens63@example.org,Tomás Llorens,,2026-10-27,B-004,1,24.00,Valencia,1
+W10095,1, SERRANO.ALVARO@EXAMPLE.NET,Álvaro Serrano,,2026-10-28,R-002,6,81.00,Valencia,0
+W10095,2, SERRANO.ALVARO@EXAMPLE.NET,Álvaro Serrano,,2026-10-28,T-002,6,77.40,Valencia,0
+W10095,3, SERRANO.ALVARO@EXAMPLE.NET,Álvaro Serrano,,2026-10-28,E-002,6,117.00,Valencia,0
+W10200,1,no tengo,Mónica Serrano,676797643,2026-10-28,B-004,1,24.00,Xirivella,1
+W10200,2,no tengo,Mónica Serrano,676797643,2026-10-28,B-004,6,144.00,Xirivella,1
+W10200,3,no tengo,Mónica Serrano,676797643,2026-10-28,E-002,1,19.50,Xirivella,1
+W10202,1,iglesias.veronica@example.net,Verónica Iglesias,,2026-10-28,T-001,1,7.50,Valencia,
+W10404,1,msanchez@example.org,Manuel Sánchez,617 908 641,2026-10-28,G-003,1,48.00,Paterna,
+W10358,1,alvarez.veronica@example.org,VERONICA ALVAREZ,,2026-10-29,B-001,1,6.90,Burjassot,0
+W10381,1,silviacastro85@example.net,Silvia Castro,,2026-10-31,T-002,1,12.90,Valencia,0
+W10381,2,silviacastro85@example.net,Silvia Castro,,2026-10-31,T-002,1,12.90,Valencia,0
+W10253,1,ortiz.oscar@example.net,Óscar Ortiz,684 161 692,2026-11-01,R-001,1,8.90,Paterna,1
+W10253,2,ortiz.oscar@example.net,Óscar Ortiz,684 161 692,2026-11-01,R-002,1,13.50,Paterna,1
+W10352,1,agallego@example.net,Andrés Gallego,651 104 754,2026-11-01,T-001,1,7.50,Valencia,0
+W10352,2,agallego@example.net,Andrés Gallego,651 104 754,2026-11-01,T-002,1,12.90,Valencia,0
+W10465,1,lvazquez@example.com,Lucía Vázquez,,2026-11-02,T-005,1,28.50,Valencia,
+W10465,2,lvazquez@example.com,Lucía Vázquez,,2026-11-02,E-003,1,42.00,Valencia,
+W10053,1,pilarnavarro75@example.org,Pilar Navarro,653462475,2026-11-03,B-001,1,6.90,Xirivella,1
+W10069,1,idelgado@example.net,Inés Delgado,,2026-11-03,B-001,2,13.80,Valencia,
+W10234,1,martavidal57@example.net,Marta Vidal,,2026-11-03,T-002,1,12.90,Torrent,0
+W10070,1,cprieto@example.net,Clara Prieto,689513433,2026-11-04,B-001,1,6.90,Valencia,1
+W10334,1,bsanchez@example.com,Begoña Sánchez,675099770,2026-11-06,T-004,1,22.00,Valencia,1
+W10334,2,bsanchez@example.com,Begoña Sánchez,675099770,2026-11-06,T-002,3,38.70,Valencia,1
+W10334,3,bsanchez@example.com,Begoña Sánchez,675099770,2026-11-06,G-001,1,9.80,Valencia,1
+W10176,1,anacruz51@example.com,Ana Cruz,,2026-11-08,T-005,1,28.50,Valencia,1
+W10176,2,anacruz51@example.com,Ana Cruz,,2026-11-08,B-003,1,17.80,Valencia,1
+W10495,1,laura.iglesias@example.org,Beatriz Iglesias,,2026-11-08,T-002,6,77.40,Burjassot,1
+W10418,1,sgomez@example.com,Silvia Gómez,0034620994510,2026-11-09,T-003,6,99.00,Valencia,0
+W10418,2,sgomez@example.com,Silvia Gómez,0034620994510,2026-11-09,T-002,3,38.70,Valencia,0
+W10298,1,davidramos2@example.org,David Ramos,,2026-11-11,R-002,3,40.50,Valencia,0
+W10298,2,davidramos2@example.org,David Ramos,,2026-11-11,B-002,2,21.00,Valencia,0
+W10464,1,gomez.laura@example.com,Laura Gómez,608907140,2026-11-11,T-002,6,77.40,Burjassot,
+W10464,2,gomez.laura@example.com,Laura Gómez,608907140,2026-11-11,R-002,1,13.50,Burjassot,
+W10283,1,delgado.rocio@example.com,Rocío Delgado,,2026-11-12,T-001,2,15.00,Alboraya,0
+W10283,2,delgado.rocio@example.com,Rocío Delgado,,2026-11-12,T-001,1,7.50,Alboraya,0
+W10210,1,higlesias@example.com,Hector Iglesias,0034643292127,2026-11-17,R-002,2,27.00,Valencia,0
+W10071,1,cprieto@example.net,CLARA PRIETO,689513433,2026-11-21,B-002,1,10.50,Valencia,1
+W10096,1,nuria.soler@example.net,Nuria Soler,,2026-11-21,T-006,2,108.00,Valencia,0
+W10096,2,nuria.soler@example.net,Nuria Soler,,2026-11-21,T-005,6,171.00,Valencia,0
+W10480,1,monicacruz38@example.com,Mónica Cruz,,2026-11-25,T-002,1,12.90,Valencia,1
+W10145,1,begonaferrer76@example.com,BEGONA FERRER,,2026-11-26,B-001,1,6.90,Valencia,1
+W10145,2,begonaferrer76@example.com,BEGONA FERRER,,2026-11-26,E-001,1,11.90,Valencia,1
+W10455,1,,María Hernández,630147195,2026-11-26,T-003,3,49.50,Valencia,

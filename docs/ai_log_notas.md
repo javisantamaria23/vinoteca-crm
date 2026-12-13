@@ -13,6 +13,9 @@ Herramienta usada: Claude (Anthropic), para diseñar, escribir código y revisar
 - **Código escrito para otra versión de Next.js.** La página de prueba no compilaba: Next.js 16 con Cache Components exige que la lectura de datos vaya dentro de `<Suspense>`. Se detectó porque `npm run build` falló antes de subir nada, y se corrigió leyendo la documentación de la versión instalada.
 - **Variables de entorno.** La primera comprobación de la web publicada mostraba "Falta configurar la conexión", aunque las variables ya estaban puestas en Vercel. Las `NEXT_PUBLIC_` se fijan al compilar, y el redeploy todavía no había terminado. Un minuto después ya funcionaba.
 
+- **El generador de datos falseaba su propia "verdad".** En la primera versión, 2 de las 12 personas "con dos emails" no usaban nunca el segundo email, porque compraban sobre todo en la tienda. Además, un pedido podía recibir a la vez el defecto "email inválido" y el de "sin email", con lo que el recuento de defectos no cuadraba. Se detectó contando los defectos en los CSV con un script independiente, en lugar de fiarse de la lista que imprimía el generador.
+- **Demasiados datos para el método de carga.** La primera versión generaba 3.500 filas y un SQL de casi 500 KB, demasiado para pegarlo en el SQL Editor. Se redujo a unas 1.500 filas manteniendo todos los defectos.
+
 ## Decisiones tomadas por mí
 - Seguridad (RLS): activada en todas las tablas, con una política de solo lectura para el visitante anónimo. No se desactivó, aunque los datos sean inventados, porque la web es pública y nadie debe poder escribir desde fuera.
 - No quitar puntos ni "+etiquetas" de los Gmail: es preferible un duplicado a fusionar a dos personas distintas.
