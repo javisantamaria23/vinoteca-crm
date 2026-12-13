@@ -1,0 +1,18 @@
+# Notas para el AI log (borrador; se redacta al final en el paso 11)
+
+Herramienta usada: Claude (Anthropic), para diseñar, escribir código y revisar.
+
+## Lo que pedí y salió bien a la primera
+- Crear la app Next.js y desplegarla vacía en Vercel.
+- El esquema SQL a partir del modelo: se probó en un Postgres local, ejecutándolo dos veces seguidas, antes de llevarlo a Supabase.
+
+## Lo que la IA hizo mal con total seguridad, y cómo se detectó
+- **El primer modelo de datos tenía una regla de identidad imposible de aplicar.** La pasada 4 comparaba "nombre + ciudad", pero el formulario de catas no recogía la ciudad y los tickets de tienda no tienen nombre. Lo detecté al pedir una revisión crítica del modelo, comprobando qué columnas tenía cada fuente. Solución: añadir la ciudad al formulario de catas.
+- **El primer modelo perdía emails.** Guardaba un solo email por persona, así que el segundo email de alguien no servía para reconocerle después. Solución: la tabla `contact_identifier`.
+- **Contaba como clientes los tickets en efectivo sin tarjeta ni teléfono.** Eso habría inflado la base con "clientes" que no existen. Ahora se cuentan como ventas anónimas.
+- **Código escrito para otra versión de Next.js.** La página de prueba no compilaba: Next.js 16 con Cache Components exige que la lectura de datos vaya dentro de `<Suspense>`. Se detectó porque `npm run build` falló antes de subir nada, y se corrigió leyendo la documentación de la versión instalada.
+- **Variables de entorno.** La primera comprobación de la web publicada mostraba "Falta configurar la conexión", aunque las variables ya estaban puestas en Vercel. Las `NEXT_PUBLIC_` se fijan al compilar, y el redeploy todavía no había terminado. Un minuto después ya funcionaba.
+
+## Decisiones tomadas por mí
+- Seguridad (RLS): activada en todas las tablas, con una política de solo lectura para el visitante anónimo. No se desactivó, aunque los datos sean inventados, porque la web es pública y nadie debe poder escribir desde fuera.
+- No quitar puntos ni "+etiquetas" de los Gmail: es preferible un duplicado a fusionar a dos personas distintas.
